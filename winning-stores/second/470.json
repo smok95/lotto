@@ -64,14 +64,14 @@
  },
  {
   "name": "LA24",
-  "address": "",
+  "address": "대구 달서구 호산동 720-4",
   "combination": "",
   "lat": 35.839756,
   "lng": 128.4907
  },
  {
   "name": "하이마트",
-  "address": "",
+  "address": "인천 서구 심곡동 333-7",
   "combination": "",
   "lat": 37.54449,
   "lng": 126.672325
@@ -169,7 +169,7 @@
  },
  {
   "name": "진주상회",
-  "address": "",
+  "address": "경남 진주시 강남동 5-2",
   "combination": "",
   "lat": 35.187153,
   "lng": 128.08723

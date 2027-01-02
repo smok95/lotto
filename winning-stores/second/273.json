@@ -22,14 +22,14 @@
  },
  {
   "name": "무지개복권방",
-  "address": "",
+  "address": "부산 북구 구포동 1248-25",
   "combination": "",
   "lat": 35.2252,
   "lng": 129.00967
  },
  {
   "name": "GS25(경성중앙점)",
-  "address": "",
+  "address": "부산 남구 대연동 72-7",
   "combination": "",
   "lat": 35.136658,
   "lng": 129.09901
@@ -43,14 +43,14 @@
  },
  {
   "name": "하이마트",
-  "address": "",
+  "address": "인천 서구 심곡동 333-7",
   "combination": "",
   "lat": 37.54449,
   "lng": 126.672325
  },
  {
   "name": "로또복권판매점",
-  "address": "",
+  "address": "인천 부평구 갈산1동 70-1",
   "combination": "",
   "lat": 37.5185,
   "lng": 126.72734
@@ -78,14 +78,14 @@
  },
  {
   "name": "춤추는로또",
-  "address": "",
+  "address": "울산 울주군 언양읍 남부리 115-1",
   "combination": "",
   "lat": 35.55847,
   "lng": 129.1153
  },
  {
   "name": "오또로또",
-  "address": "",
+  "address": "경기 이천시 마장면 오천리 283-15",
   "combination": "",
   "lat": 37.253735,
   "lng": 127.3523
@@ -141,7 +141,7 @@
  },
  {
   "name": "개미복권",
-  "address": "",
+  "address": "경남 창원시 동정동 290-11",
   "combination": "",
   "lat": 35.263363,
   "lng": 128.61545

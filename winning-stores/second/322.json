@@ -1,7 +1,7 @@
 [
  {
   "name": "광명식품",
-  "address": "",
+  "address": "서울 중구 만리동1가 50-2",
   "combination": "",
   "lat": 37.557186,
   "lng": 126.96827
@@ -36,28 +36,28 @@
  },
  {
   "name": "봉천식품",
-  "address": "",
+  "address": "서울 관악구 봉천2동 7-273",
   "combination": "",
   "lat": 37.488262,
   "lng": 126.957664
  },
  {
   "name": "노다지복권방",
-  "address": "",
+  "address": "부산 중구 동광동5가 16",
   "combination": "",
   "lat": 35.107334,
   "lng": 129.03322
  },
  {
   "name": "복권명당",
-  "address": "",
+  "address": "대구 수성구 두산동 153-2",
   "combination": "",
   "lat": 35.832314,
   "lng": 128.61722
  },
  {
   "name": "역전식품",
-  "address": "",
+  "address": "인천 남구 도화동 80-83",
   "combination": "",
   "lat": 37.467247,
   "lng": 126.65608
@@ -78,7 +78,7 @@
  },
  {
   "name": "로또방",
-  "address": "",
+  "address": "대전 중구 대흥동 452-55",
   "combination": "",
   "lat": 36.32416,
   "lng": 127.422935
@@ -99,7 +99,7 @@
  },
  {
   "name": "역전광장상회",
-  "address": "",
+  "address": "경기 파주시 금촌1동 329-19",
   "combination": "",
   "lat": 37.765278,
   "lng": 126.77464

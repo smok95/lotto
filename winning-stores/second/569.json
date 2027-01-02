@@ -71,14 +71,14 @@
  },
  {
   "name": "우리상회",
-  "address": "",
+  "address": "인천 동구 송림동 31-16번지",
   "combination": "",
   "lat": 37.47762,
   "lng": 126.64983
  },
  {
   "name": "CU(구월프랜드점)",
-  "address": "",
+  "address": "인천 남동구 구월동 1191-10번지",
   "combination": "",
   "lat": 37.44723,
   "lng": 126.7076
@@ -127,7 +127,7 @@
  },
  {
   "name": "복권",
-  "address": "",
+  "address": "경기 의정부시 의정부동 153",
   "combination": "",
   "lat": 37.73927,
   "lng": 127.04927

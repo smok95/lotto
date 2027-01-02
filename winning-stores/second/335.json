@@ -29,7 +29,7 @@
  },
  {
   "name": "행운복권방",
-  "address": "",
+  "address": "서울 성북구 보문동2가 104",
   "combination": "",
   "lat": 37.58599,
   "lng": 127.01871
@@ -43,7 +43,7 @@
  },
  {
   "name": "희망로또",
-  "address": "",
+  "address": "부산 사상구 괘법동 535-19",
   "combination": "",
   "lat": 35.17022,
   "lng": 128.9813
@@ -64,14 +64,14 @@
  },
  {
   "name": "복권방",
-  "address": "",
+  "address": "인천 부평구 부평동 439-11",
   "combination": "",
   "lat": 37.50139,
   "lng": 126.72213
  },
  {
   "name": "복권방",
-  "address": "",
+  "address": "인천 부평구 부평동 439-11",
   "combination": "",
   "lat": 37.50139,
   "lng": 126.72213

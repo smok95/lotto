@@ -50,7 +50,7 @@
  },
  {
   "name": "CentrePoint금곡",
-  "address": "",
+  "address": "부산 북구 금곡동 57-7",
   "combination": "",
   "lat": 35.263943,
   "lng": 129.01996
@@ -64,7 +64,7 @@
  },
  {
   "name": "드림마트복권",
-  "address": "",
+  "address": "대구 서구 비산7동 1717-2",
   "combination": "",
   "lat": 35.892426,
   "lng": 128.55266
@@ -176,7 +176,7 @@
  },
  {
   "name": "온누리로또",
-  "address": "",
+  "address": "경기 수원시 권선구 세류동 1075-2 1층",
   "combination": "",
   "lat": 37.25713,
   "lng": 127.017456
@@ -225,7 +225,7 @@
  },
  {
   "name": "k마트",
-  "address": "",
+  "address": "경북 포항시 북구 득량동 170-1",
   "combination": "",
   "lat": 36.029087,
   "lng": 129.34732

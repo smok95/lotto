@@ -29,7 +29,7 @@
  },
  {
   "name": "-",
-  "address": "",
+  "address": "서울 영등포구 영등포동4가 425-8",
   "combination": "",
   "lat": 37.516186,
   "lng": 126.90526
@@ -64,21 +64,21 @@
  },
  {
   "name": "CU(민락해변점)",
-  "address": "",
+  "address": "부산 수영구 민락동 176-14",
   "combination": "",
   "lat": 35.155937,
   "lng": 129.12358
  },
  {
   "name": "MC수영점",
-  "address": "",
+  "address": "부산 수영구 광안동 688-27",
   "combination": "",
   "lat": 35.16418,
   "lng": 129.11385
  },
  {
   "name": "왕대박마트",
-  "address": "",
+  "address": "부산 수영구 망미동 431-27",
   "combination": "",
   "lat": 35.17537,
   "lng": 129.1073
@@ -155,7 +155,7 @@
  },
  {
   "name": "한아름슈퍼",
-  "address": "",
+  "address": "울산 남구 무거동 623-19",
   "combination": "",
   "lat": 35.517834,
   "lng": 129.34062

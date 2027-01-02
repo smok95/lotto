@@ -8,7 +8,7 @@
  },
  {
   "name": "만나식품",
-  "address": "",
+  "address": "서울 성북구 장위동 64-8 35/5",
   "combination": "",
   "lat": 37.612206,
   "lng": 127.05527
@@ -43,14 +43,14 @@
  },
  {
   "name": "영화사랑",
-  "address": "",
+  "address": "인천 부평구 청천동 15-9",
   "combination": "",
   "lat": 37.51773,
   "lng": 126.703705
  },
  {
   "name": "복권방",
-  "address": "",
+  "address": "인천 부평구 부개동 131-11",
   "combination": "",
   "lat": 37.493946,
   "lng": 126.73508
