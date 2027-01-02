@@ -1,0 +1,4650 @@
+[
+ {
+  "name": "아멘로또",
+  "address": "서울 중랑구 용마산로115길 127 , 1층 에스1111호(망우동,한일써너스빌리젠시1단지)",
+  "combination": "",
+  "lat": 37.597103,
+  "lng": 127.09351
+ },
+ {
+  "name": "남산골",
+  "address": "서울 중구 퇴계로 222-1 1층",
+  "combination": "",
+  "lat": 37.561584,
+  "lng": 126.99656
+ },
+ {
+  "name": "평안당",
+  "address": "서울 종로구 종로 219",
+  "combination": "",
+  "lat": 37.57122,
+  "lng": 127.00217
+ },
+ {
+  "name": "가로매점",
+  "address": "서울 종로구 종로 186 우리은행앞 가판",
+  "combination": "",
+  "lat": 37.570404,
+  "lng": 126.99847
+ },
+ {
+  "name": "종로3가1호선역2번출구가로판매점82호",
+  "address": "서울 종로구 돈화문로 23 가판",
+  "combination": "",
+  "lat": 37.570705,
+  "lng": 126.99191
+ },
+ {
+  "name": "BN항공여행사",
+  "address": "서울 종로구 평창문화로 43-1",
+  "combination": "",
+  "lat": 37.605442,
+  "lng": 126.96611
+ },
+ {
+  "name": "우리세탁",
+  "address": "서울 은평구 응암로 263 벧엘블레스빌 102호",
+  "combination": "",
+  "lat": 37.595455,
+  "lng": 126.91838
+ },
+ {
+  "name": "이촌가판점",
+  "address": "서울 용산구 이촌로71길 10 가판판매대",
+  "combination": "",
+  "lat": 37.521015,
+  "lng": 126.97314
+ },
+ {
+  "name": "시온복권방",
+  "address": "서울 용산구 새창로 213 1층",
+  "combination": "",
+  "lat": 37.530487,
+  "lng": 126.96726
+ },
+ {
+  "name": "가로판매점",
+  "address": "서울 용산구 원효로 166-1 황제노래방 입구 앞 가판",
+  "combination": "",
+  "lat": 37.535168,
+  "lng": 126.96144
+ },
+ {
+  "name": "로또명당",
+  "address": "서울 용산구 이태원로14길 6 제3호 (이태원동)",
+  "combination": "",
+  "lat": 37.533833,
+  "lng": 126.99006
+ },
+ {
+  "name": "로또킹",
+  "address": "서울 영등포구 영중로 2 1층(영등포동3가)",
+  "combination": "",
+  "lat": 37.516743,
+  "lng": 126.90673
+ },
+ {
+  "name": "풍년로또",
+  "address": "서울 영등포구 국회대로 639-1 1층 오른쪽(영등포동8가)",
+  "combination": "",
+  "lat": 37.525814,
+  "lng": 126.90512
+ },
+ {
+  "name": "로또킹",
+  "address": "서울 영등포구 영중로 2 1층(영등포동3가)",
+  "combination": "",
+  "lat": 37.516743,
+  "lng": 126.90673
+ },
+ {
+  "name": "로또킹",
+  "address": "서울 영등포구 영중로 2 1층(영등포동3가)",
+  "combination": "",
+  "lat": 37.516743,
+  "lng": 126.90673
+ },
+ {
+  "name": "로또킹",
+  "address": "서울 영등포구 영중로 2 1층(영등포동3가)",
+  "combination": "",
+  "lat": 37.516743,
+  "lng": 126.90673
+ },
+ {
+  "name": "바로정보",
+  "address": "서울 양천구 공항대로 562 1층",
+  "combination": "",
+  "lat": 37.549168,
+  "lng": 126.8676
+ },
+ {
+  "name": "로또행운마트",
+  "address": "서울 양천구 남부순환로 327 1층",
+  "combination": "",
+  "lat": 37.537743,
+  "lng": 126.82747
+ },
+ {
+  "name": "천하명당복권방(신정점)",
+  "address": "서울 양천구 오목로 152 1층 오른쪽 두번째",
+  "combination": "",
+  "lat": 37.524643,
+  "lng": 126.85426
+ },
+ {
+  "name": "남부지원앞 판매점",
+  "address": "서울 양천구 신월로 333 1층",
+  "combination": "",
+  "lat": 37.52196,
+  "lng": 126.85809
+ },
+ {
+  "name": "일등당첨",
+  "address": "서울 양천구 신월로 266 1층 106호",
+  "combination": "",
+  "lat": 37.521976,
+  "lng": 126.85076
+ },
+ {
+  "name": "천하명당",
+  "address": "서울 송파구 백제고분로40길 31 1층",
+  "combination": "",
+  "lat": 37.502026,
+  "lng": 127.10795
+ },
+ {
+  "name": "CU 송파고분로점",
+  "address": "서울 송파구 백제고분로46길 43",
+  "combination": "",
+  "lat": 37.50684,
+  "lng": 127.11564
+ },
+ {
+  "name": "잠실매점",
+  "address": "서울 송파구 올림픽로 269 잠실역 8번출구 앞 가판",
+  "combination": "",
+  "lat": 37.514458,
+  "lng": 127.10058
+ },
+ {
+  "name": "토큰판매소",
+  "address": "서울 송파구 바람드리길 62",
+  "combination": "",
+  "lat": 37.5367,
+  "lng": 127.12236
+ },
+ {
+  "name": "잠실매점",
+  "address": "서울 송파구 올림픽로 269 잠실역 8번출구 앞 가판",
+  "combination": "",
+  "lat": 37.514458,
+  "lng": 127.10058
+ },
+ {
+  "name": "잠실매점",
+  "address": "서울 송파구 올림픽로 269 잠실역 8번출구 앞 가판",
+  "combination": "",
+  "lat": 37.514458,
+  "lng": 127.10058
+ },
+ {
+  "name": "대만상사",
+  "address": "서울 성북구 보국문로11길 30",
+  "combination": "",
+  "lat": 37.60876,
+  "lng": 127.00834
+ },
+ {
+  "name": "복권천국",
+  "address": "서울 성동구 무학봉16길 22-2 1층",
+  "combination": "",
+  "lat": 37.559944,
+  "lng": 127.03292
+ },
+ {
+  "name": "복권나라",
+  "address": "서울 성동구 용답중앙15길 12-1 1층",
+  "combination": "",
+  "lat": 37.564453,
+  "lng": 127.05385
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "경부선 하차장로또방",
+  "address": "서울 서초구 신반포로 194 코너1호점 (하차장로또)",
+  "combination": "",
+  "lat": 37.506374,
+  "lng": 127.007774
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "이마트24 서초네오점",
+  "address": "서울 서초구 서초중앙로20길 37 파라오하우스 1층",
+  "combination": "",
+  "lat": 37.4925,
+  "lng": 127.01622
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "인터넷 복권판매사이트",
+  "address": "동행복권(dhlottery.co.kr)",
+  "combination": "",
+  "lat": 37.482063,
+  "lng": 127.015785
+ },
+ {
+  "name": "행운을 주는터",
+  "address": "서울 서대문구 홍은중앙로3길 9 두산위브 단지내 상가 지하2층 2호",
+  "combination": "",
+  "lat": 37.597897,
+  "lng": 126.94604
+ },
+ {
+  "name": "팬시갤러리",
+  "address": "서울 서대문구 통일로 153-1",
+  "combination": "",
+  "lat": 37.56774,
+  "lng": 126.96446
+ },
+ {
+  "name": "행운을 주는터",
+  "address": "서울 서대문구 홍은중앙로3길 9 두산위브 단지내 상가 지하2층 2호",
+  "combination": "",
+  "lat": 37.597897,
+  "lng": 126.94604
+ },
+ {
+  "name": "서교동가판점",
+  "address": "서울 마포구 양화로 115-1 가판점",
+  "combination": "",
+  "lat": 37.554024,
+  "lng": 126.91968
+ },
+ {
+  "name": "대구상회",
+  "address": "서울 마포구 토정로31길 51",
+  "combination": "",
+  "lat": 37.54298,
+  "lng": 126.94377
+ },
+ {
+  "name": "행복로또",
+  "address": "서울 마포구 마포대로 173 101호",
+  "combination": "",
+  "lat": 37.549904,
+  "lng": 126.95445
+ },
+ {
+  "name": "서교동가판점",
+  "address": "서울 마포구 양화로 115-1 가판점",
+  "combination": "",
+  "lat": 37.554024,
+  "lng": 126.91968
+ },
+ {
+  "name": "복권나라",
+  "address": "서울 동작구 상도로 178 1층 101호",
+  "combination": "",
+  "lat": 37.50437,
+  "lng": 126.93872
+ },
+ {
+  "name": "복권나라 동작상도",
+  "address": "서울 동작구 상도로37길 56 1층",
+  "combination": "",
+  "lat": 37.49917,
+  "lng": 126.95177
+ },
+ {
+  "name": "신영상회",
+  "address": "서울 동작구 장승배기로 143",
+  "combination": "",
+  "lat": 37.510372,
+  "lng": 126.9399
+ },
+ {
+  "name": "상도편의점",
+  "address": "서울 동작구 상도로 276",
+  "combination": "",
+  "lat": 37.502705,
+  "lng": 126.94772
+ },
+ {
+  "name": "개미식품",
+  "address": "서울 동작구 노량진로 110 건설상가 115호",
+  "combination": "",
+  "lat": 37.513187,
+  "lng": 126.937996
+ },
+ {
+  "name": "토로또가판점",
+  "address": "서울 동작구 노량진로 168-2 가판",
+  "combination": "",
+  "lat": 37.513664,
+  "lng": 126.9446
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "금화당안경원",
+  "address": "서울 동대문구 천호대로83길 52",
+  "combination": "",
+  "lat": 37.564415,
+  "lng": 127.06571
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "보성정보통신",
+  "address": "서울 동대문구 장한로2길 24",
+  "combination": "",
+  "lat": 37.56192,
+  "lng": 127.0665
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "보성정보통신",
+  "address": "서울 동대문구 장한로2길 24",
+  "combination": "",
+  "lat": 37.56192,
+  "lng": 127.0665
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "J수퍼",
+  "address": "서울 동대문구 왕산로 211",
+  "combination": "",
+  "lat": 37.58108,
+  "lng": 127.04606
+ },
+ {
+  "name": "스파",
+  "address": "서울 노원구 동일로 1493 주공10단지종합상가111",
+  "combination": "",
+  "lat": 37.66167,
+  "lng": 127.05789
+ },
+ {
+  "name": "인동상회",
+  "address": "서울 노원구 한글비석로 396 벽산아파트상가108-116",
+  "combination": "",
+  "lat": 37.660473,
+  "lng": 127.0722
+ },
+ {
+  "name": "로또수락산점",
+  "address": "서울 노원구 동일로 1689 대덕하이베라스101호",
+  "combination": "",
+  "lat": 37.67912,
+  "lng": 127.05494
+ },
+ {
+  "name": "스파",
+  "address": "서울 노원구 동일로 1493 주공10단지종합상가111",
+  "combination": "",
+  "lat": 37.66167,
+  "lng": 127.05789
+ },
+ {
+  "name": "미래복권",
+  "address": "서울 노원구 동일로191길 7 1층",
+  "combination": "",
+  "lat": 37.62519,
+  "lng": 127.07262
+ },
+ {
+  "name": "스파",
+  "address": "서울 노원구 동일로 1493 주공10단지종합상가111",
+  "combination": "",
+  "lat": 37.66167,
+  "lng": 127.05789
+ },
+ {
+  "name": "드림복권",
+  "address": "서울 금천구 시흥대로76길 8 1층",
+  "combination": "",
+  "lat": 37.45797,
+  "lng": 126.89989
+ },
+ {
+  "name": "드림복권",
+  "address": "서울 금천구 시흥대로76길 8 1층",
+  "combination": "",
+  "lat": 37.45797,
+  "lng": 126.89989
+ },
+ {
+  "name": "드림복권",
+  "address": "서울 금천구 시흥대로76길 8 1층",
+  "combination": "",
+  "lat": 37.45797,
+  "lng": 126.89989
+ },
+ {
+  "name": "드림복권",
+  "address": "서울 금천구 시흥대로76길 8 1층",
+  "combination": "",
+  "lat": 37.45797,
+  "lng": 126.89989
+ },
+ {
+  "name": "드림복권",
+  "address": "서울 금천구 시흥대로76길 8 1층",
+  "combination": "",
+  "lat": 37.45797,
+  "lng": 126.89989
+ },
+ {
+  "name": "드림복권",
+  "address": "서울 금천구 시흥대로76길 8 1층",
+  "combination": "",
+  "lat": 37.45797,
+  "lng": 126.89989
+ },
+ {
+  "name": "서울구가-17가판",
+  "address": "서울 구로구 구로동로 130-3 구로4동우체국앞가판",
+  "combination": "",
+  "lat": 37.490265,
+  "lng": 126.88423
+ },
+ {
+  "name": "다모아복권",
+  "address": "서울 구로구 경인로19길 4",
+  "combination": "",
+  "lat": 37.495926,
+  "lng": 126.84278
+ },
+ {
+  "name": "현대식품",
+  "address": "서울 광진구 아차산로 413",
+  "combination": "",
+  "lat": 37.537937,
+  "lng": 127.08848
+ },
+ {
+  "name": "고고GOGO로또",
+  "address": "서울 광진구 자양로15길 34",
+  "combination": "",
+  "lat": 37.53564,
+  "lng": 127.08176
+ },
+ {
+  "name": "현대식품",
+  "address": "서울 광진구 아차산로 413",
+  "combination": "",
+  "lat": 37.537937,
+  "lng": 127.08848
+ },
+ {
+  "name": "현대식품",
+  "address": "서울 광진구 아차산로 413",
+  "combination": "",
+  "lat": 37.537937,
+  "lng": 127.08848
+ },
+ {
+  "name": "우리식품",
+  "address": "서울 광진구 아차산로 589",
+  "combination": "",
+  "lat": 37.54598,
+  "lng": 127.10474
+ },
+ {
+  "name": "고고GOGO로또",
+  "address": "서울 광진구 자양로15길 34",
+  "combination": "",
+  "lat": 37.53564,
+  "lng": 127.08176
+ },
+ {
+  "name": "헬스프라자",
+  "address": "서울 관악구 관악로 184 1층",
+  "combination": "",
+  "lat": 37.48152,
+  "lng": 126.95323
+ },
+ {
+  "name": "복권나라",
+  "address": "서울 관악구 남부순환로 1739-9 1층",
+  "combination": "",
+  "lat": 37.482803,
+  "lng": 126.9435
+ },
+ {
+  "name": "명당",
+  "address": "서울 강서구 강서로18가길 4",
+  "combination": "",
+  "lat": 37.534122,
+  "lng": 126.84706
+ },
+ {
+  "name": "대박복권",
+  "address": "서울 강서구 마곡중앙1로 26 103호 (마곡동 엠리체)",
+  "combination": "",
+  "lat": 37.558628,
+  "lng": 126.82385
+ },
+ {
+  "name": "소리창고",
+  "address": "서울 강서구 강서로 306",
+  "combination": "",
+  "lat": 37.552887,
+  "lng": 126.83674
+ },
+ {
+  "name": "금강식품",
+  "address": "서울 강서구 강서로 207",
+  "combination": "",
+  "lat": 37.544373,
+  "lng": 126.83739
+ },
+ {
+  "name": "명당",
+  "address": "서울 강서구 강서로18가길 4",
+  "combination": "",
+  "lat": 37.534122,
+  "lng": 126.84706
+ },
+ {
+  "name": "에덴복권사무써비스",
+  "address": "서울 강북구 덕릉로 5",
+  "combination": "",
+  "lat": 37.634007,
+  "lng": 127.01414
+ },
+ {
+  "name": "행운복권",
+  "address": "서울 강북구 솔샘로 212 1층",
+  "combination": "",
+  "lat": 37.619957,
+  "lng": 127.01623
+ },
+ {
+  "name": "행운복권",
+  "address": "서울 강북구 솔샘로 212 1층",
+  "combination": "",
+  "lat": 37.619957,
+  "lng": 127.01623
+ },
+ {
+  "name": "행운복권",
+  "address": "서울 강북구 솔샘로 212 1층",
+  "combination": "",
+  "lat": 37.619957,
+  "lng": 127.01623
+ },
+ {
+  "name": "에덴복권사무써비스",
+  "address": "서울 강북구 덕릉로 5",
+  "combination": "",
+  "lat": 37.634007,
+  "lng": 127.01414
+ },
+ {
+  "name": "CU(수유대로점)",
+  "address": "서울 강북구 노해로 121 두울빌딩",
+  "combination": "",
+  "lat": 37.64605,
+  "lng": 127.0244
+ },
+ {
+  "name": "행운복권",
+  "address": "서울 강북구 솔샘로 212 1층",
+  "combination": "",
+  "lat": 37.619957,
+  "lng": 127.01623
+ },
+ {
+  "name": "행운복권",
+  "address": "서울 강북구 솔샘로 212 1층",
+  "combination": "",
+  "lat": 37.619957,
+  "lng": 127.01623
+ },
+ {
+  "name": "대박복권방",
+  "address": "서울 강동구 구천면로 300",
+  "combination": "",
+  "lat": 37.546387,
+  "lng": 127.13425
+ },
+ {
+  "name": "고덕로또복권",
+  "address": "서울 강동구 상일로15길 18 1층",
+  "combination": "",
+  "lat": 37.55826,
+  "lng": 127.17009
+ },
+ {
+  "name": "삼정그린환경",
+  "address": "서울 강동구 양재대로 1355 오스카상가136호",
+  "combination": "",
+  "lat": 37.527393,
+  "lng": 127.13561
+ },
+ {
+  "name": "가판점",
+  "address": "서울 강동구 천호대로 1073-1 앞 가판점",
+  "combination": "",
+  "lat": 37.536476,
+  "lng": 127.13121
+ },
+ {
+  "name": "반여상회",
+  "address": "부산 해운대구 선수촌로 190 1층",
+  "combination": "",
+  "lat": 35.2094,
+  "lng": 129.1246
+ },
+ {
+  "name": "백금당",
+  "address": "부산 중구 중구로29번길 26",
+  "combination": "",
+  "lat": 35.10052,
+  "lng": 129.02654
+ },
+ {
+  "name": "좋은날",
+  "address": "부산 수영구 광안로 17-1 1층 오른쪽상가(광안동)",
+  "combination": "",
+  "lat": 35.156734,
+  "lng": 129.11485
+ },
+ {
+  "name": "세원로또복권방",
+  "address": "부산 수영구 수영로725번길 53 101호",
+  "combination": "",
+  "lat": 35.168324,
+  "lng": 129.11601
+ },
+ {
+  "name": "세원로또복권방",
+  "address": "부산 수영구 수영로725번길 53 101호",
+  "combination": "",
+  "lat": 35.168324,
+  "lng": 129.11601
+ },
+ {
+  "name": "세원로또복권방",
+  "address": "부산 수영구 수영로725번길 53 101호",
+  "combination": "",
+  "lat": 35.168324,
+  "lng": 129.11601
+ },
+ {
+  "name": "복권천국",
+  "address": "부산 서구 구덕로 207-1",
+  "combination": "",
+  "lat": 35.103184,
+  "lng": 129.01971
+ },
+ {
+  "name": "돈벼락 하단점",
+  "address": "부산 사하구 낙동남로 1401-1",
+  "combination": "",
+  "lat": 35.106533,
+  "lng": 128.96503
+ },
+ {
+  "name": "복전",
+  "address": "부산 사하구 윤공단로 136 1층",
+  "combination": "",
+  "lat": 35.06119,
+  "lng": 128.97322
+ },
+ {
+  "name": "왕대박복권",
+  "address": "부산 사하구 낙동대로486번길 9",
+  "combination": "",
+  "lat": 35.10823,
+  "lng": 128.96814
+ },
+ {
+  "name": "왕대박복권",
+  "address": "부산 사하구 낙동대로486번길 9",
+  "combination": "",
+  "lat": 35.10823,
+  "lng": 128.96814
+ },
+ {
+  "name": "복권방",
+  "address": "부산 사상구 백양대로 430 2동 111호",
+  "combination": "",
+  "lat": 35.152687,
+  "lng": 129.00497
+ },
+ {
+  "name": "노다지복권방",
+  "address": "부산 북구 낙동대로 1704",
+  "combination": "",
+  "lat": 35.206566,
+  "lng": 128.99715
+ },
+ {
+  "name": "원 복권판매점",
+  "address": "부산 북구 금곡대로 230 1층 106호 (화명동, 금융복합스포츠타운)",
+  "combination": "",
+  "lat": 35.22876,
+  "lng": 129.01291
+ },
+ {
+  "name": "빅토렘",
+  "address": "부산 부산진구 동평로405번길 94",
+  "combination": "",
+  "lat": 35.177357,
+  "lng": 129.07234
+ },
+ {
+  "name": "동해마트",
+  "address": "부산 동래구 사직북로57번길 58 애니타임 내",
+  "combination": "",
+  "lat": 35.197395,
+  "lng": 129.0588
+ },
+ {
+  "name": "동해마트",
+  "address": "부산 동래구 사직북로57번길 58 애니타임 내",
+  "combination": "",
+  "lat": 35.197395,
+  "lng": 129.0588
+ },
+ {
+  "name": "동해마트",
+  "address": "부산 동래구 사직북로57번길 58 애니타임 내",
+  "combination": "",
+  "lat": 35.197395,
+  "lng": 129.0588
+ },
+ {
+  "name": "동해마트",
+  "address": "부산 동래구 사직북로57번길 58 애니타임 내",
+  "combination": "",
+  "lat": 35.197395,
+  "lng": 129.0588
+ },
+ {
+  "name": "행운복권방",
+  "address": "부산 동래구 온천장로 99",
+  "combination": "",
+  "lat": 35.219833,
+  "lng": 129.08351
+ },
+ {
+  "name": "동해마트",
+  "address": "부산 동래구 사직북로57번길 58 애니타임 내",
+  "combination": "",
+  "lat": 35.197395,
+  "lng": 129.0588
+ },
+ {
+  "name": "부일카서비스",
+  "address": "부산 동구 자성로133번길 35",
+  "combination": "",
+  "lat": 35.140057,
+  "lng": 129.06305
+ },
+ {
+  "name": "동원드림마트",
+  "address": "부산 동구 고관로 173 동원드림타운상가104동101호",
+  "combination": "",
+  "lat": 35.132473,
+  "lng": 129.05132
+ },
+ {
+  "name": "국세청앞센타",
+  "address": "부산 동구 조방로 43 하나은행 앞 가로판매점 1층(범일동)",
+  "combination": "",
+  "lat": 35.140297,
+  "lng": 129.06012
+ },
+ {
+  "name": "부일카서비스",
+  "address": "부산 동구 자성로133번길 35",
+  "combination": "",
+  "lat": 35.140057,
+  "lng": 129.06305
+ },
+ {
+  "name": "부일카서비스",
+  "address": "부산 동구 자성로133번길 35",
+  "combination": "",
+  "lat": 35.140057,
+  "lng": 129.06305
+ },
+ {
+  "name": "부일카서비스",
+  "address": "부산 동구 자성로133번길 35",
+  "combination": "",
+  "lat": 35.140057,
+  "lng": 129.06305
+ },
+ {
+  "name": "서원탑훼미리",
+  "address": "부산 동구 수정공원로 55 4동 1층 101호",
+  "combination": "",
+  "lat": 35.13172,
+  "lng": 129.03888
+ },
+ {
+  "name": "부일카서비스",
+  "address": "부산 동구 자성로133번길 35",
+  "combination": "",
+  "lat": 35.140057,
+  "lng": 129.06305
+ },
+ {
+  "name": "복권천국",
+  "address": "부산 남구 못골로 48-2",
+  "combination": "",
+  "lat": 35.135723,
+  "lng": 129.08774
+ },
+ {
+  "name": "해바라기 복권방",
+  "address": "부산 기장군 차성동로25번길 37 가동 100호",
+  "combination": "",
+  "lat": 35.23995,
+  "lng": 129.21442
+ },
+ {
+  "name": "기장슈퍼",
+  "address": "부산 기장군 차성동로 69",
+  "combination": "",
+  "lat": 35.24388,
+  "lng": 129.2165
+ },
+ {
+  "name": "복권판매점 명지국제신도시점",
+  "address": "부산 강서구 명지국제2로 80 비주거시설동1층 54호",
+  "combination": "",
+  "lat": 35.098495,
+  "lng": 128.90872
+ },
+ {
+  "name": "복권천국",
+  "address": "대구 중구 달구벌대로 2206",
+  "combination": "",
+  "lat": 35.86256,
+  "lng": 128.60434
+ },
+ {
+  "name": "복권천국",
+  "address": "대구 중구 달구벌대로 2206",
+  "combination": "",
+  "lat": 35.86256,
+  "lng": 128.60434
+ },
+ {
+  "name": "동인마트",
+  "address": "대구 중구 태평로 266",
+  "combination": "",
+  "lat": 35.872395,
+  "lng": 128.60638
+ },
+ {
+  "name": "복권천국",
+  "address": "대구 중구 달구벌대로 2206",
+  "combination": "",
+  "lat": 35.86256,
+  "lng": 128.60434
+ },
+ {
+  "name": "반월당복권",
+  "address": "대구 중구 달구벌대로 지하 2100 E206호(덕산동,메트로센터)",
+  "combination": "",
+  "lat": 35.865128,
+  "lng": 128.59457
+ },
+ {
+  "name": "복권천국",
+  "address": "대구 중구 달구벌대로 2206",
+  "combination": "",
+  "lat": 35.86256,
+  "lng": 128.60434
+ },
+ {
+  "name": "진슈퍼",
+  "address": "대구 수성구 무열로 159 (만촌동)1층,우측상가",
+  "combination": "",
+  "lat": 35.87247,
+  "lng": 128.64738
+ },
+ {
+  "name": "NH한삼인",
+  "address": "대구 수성구 수성로 142-1",
+  "combination": "",
+  "lat": 35.838116,
+  "lng": 128.61215
+ },
+ {
+  "name": "수성복권(미니마트)",
+  "address": "대구 수성구 시지로1길 29 1층 복권판매점",
+  "combination": "",
+  "lat": 35.842392,
+  "lng": 128.69565
+ },
+ {
+  "name": "오케이(OK)복권방",
+  "address": "대구 서구 국채보상로 343 1층",
+  "combination": "",
+  "lat": 35.87242,
+  "lng": 128.5687
+ },
+ {
+  "name": "세진전자통신",
+  "address": "대구 서구 서대구로 156",
+  "combination": "",
+  "lat": 35.8719,
+  "lng": 128.55519
+ },
+ {
+  "name": "로또판매",
+  "address": "대구 서구 당산로45길 6-4",
+  "combination": "",
+  "lat": 35.856705,
+  "lng": 128.5472
+ },
+ {
+  "name": "토토복권",
+  "address": "대구 서구 달서로12길 9",
+  "combination": "",
+  "lat": 35.867477,
+  "lng": 128.57207
+ },
+ {
+  "name": "토큰박스(퀸스로드점)",
+  "address": "대구 서구 당산로 289 가로판매대 7-1",
+  "combination": "",
+  "lat": 35.862225,
+  "lng": 128.54607
+ },
+ {
+  "name": "로또복권",
+  "address": "대구 동구 아양로 294 1층",
+  "combination": "",
+  "lat": 35.890434,
+  "lng": 128.64296
+ },
+ {
+  "name": "프랜드리",
+  "address": "대구 동구 송라로10길 33 301동1215호 동대구역 센트럴시티자이 상가",
+  "combination": "",
+  "lat": 35.87309,
+  "lng": 128.62373
+ },
+ {
+  "name": "서재강변로또",
+  "address": "대구 달성군 서재로 172",
+  "combination": "",
+  "lat": 35.87866,
+  "lng": 128.49696
+ },
+ {
+  "name": "세븐일레븐 현풍대로점",
+  "address": "대구 달성군 비슬로 581 세븐일레븐현풍대로점",
+  "combination": "",
+  "lat": 35.69054,
+  "lng": 128.44447
+ },
+ {
+  "name": "구지황금로또",
+  "address": "대구 달성군 과학마을로3길 14 반도유보라 상가 황금 부동산 내",
+  "combination": "",
+  "lat": 35.65694,
+  "lng": 128.41911
+ },
+ {
+  "name": "세븐일레븐 현풍대로점",
+  "address": "대구 달성군 비슬로 581 세븐일레븐현풍대로점",
+  "combination": "",
+  "lat": 35.69054,
+  "lng": 128.44447
+ },
+ {
+  "name": "세븐일레븐 현풍대로점",
+  "address": "대구 달성군 비슬로 581 세븐일레븐현풍대로점",
+  "combination": "",
+  "lat": 35.69054,
+  "lng": 128.44447
+ },
+ {
+  "name": "세븐일레븐 현풍대로점",
+  "address": "대구 달성군 비슬로 581 세븐일레븐현풍대로점",
+  "combination": "",
+  "lat": 35.69054,
+  "lng": 128.44447
+ },
+ {
+  "name": "세븐일레븐 현풍대로점",
+  "address": "대구 달성군 비슬로 581 세븐일레븐현풍대로점",
+  "combination": "",
+  "lat": 35.69054,
+  "lng": 128.44447
+ },
+ {
+  "name": "도시복권",
+  "address": "대구 달서구 조암로 62 1층 103호",
+  "combination": "",
+  "lat": 35.823902,
+  "lng": 128.52335
+ },
+ {
+  "name": "오복상회",
+  "address": "대구 달서구 갈밭남로 12 상가4동122호(수목원제일풍경채)",
+  "combination": "",
+  "lat": 35.798676,
+  "lng": 128.53091
+ },
+ {
+  "name": "행복일등점",
+  "address": "대구 달서구 성서공단남로 37 1층 117호",
+  "combination": "",
+  "lat": 35.85018,
+  "lng": 128.53491
+ },
+ {
+  "name": "황금복권뱅크",
+  "address": "대구 달서구 명천로 43 3동 1층",
+  "combination": "",
+  "lat": 35.80593,
+  "lng": 128.51189
+ },
+ {
+  "name": "코사마트금강점",
+  "address": "대구 달서구 용산로 204 1층 코사마트",
+  "combination": "",
+  "lat": 35.855736,
+  "lng": 128.53082
+ },
+ {
+  "name": "일등복권편의점",
+  "address": "대구 달서구 대명천로 220 1층",
+  "combination": "",
+  "lat": 35.842205,
+  "lng": 128.5362
+ },
+ {
+  "name": "대림서점",
+  "address": "대구 남구 중앙대로 158 대림서점",
+  "combination": "",
+  "lat": 35.84738,
+  "lng": 128.59079
+ },
+ {
+  "name": "NBA(엔비에이)",
+  "address": "인천 영종구 신도시남로142번길 6 1동 1층 128호",
+  "combination": "",
+  "lat": 37.49342,
+  "lng": 126.49148
+ },
+ {
+  "name": "인현동지하가판",
+  "address": "인천 제물포구 참외전로 132-2 동인천역 7,8번 출구 지하1층 가판대",
+  "combination": "",
+  "lat": 37.47461,
+  "lng": 126.63176
+ },
+ {
+  "name": "한빛마트",
+  "address": "인천 연수구 먼우금로 123 동춘마을아파트상가 B5",
+  "combination": "",
+  "lat": 37.40984,
+  "lng": 126.67133
+ },
+ {
+  "name": "한빛마트",
+  "address": "인천 연수구 먼우금로 123 동춘마을아파트상가 B5",
+  "combination": "",
+  "lat": 37.40984,
+  "lng": 126.67133
+ },
+ {
+  "name": "수퍼복권대박",
+  "address": "인천 연수구 용담로 60 1층",
+  "combination": "",
+  "lat": 37.418667,
+  "lng": 126.67359
+ },
+ {
+  "name": "장군슈퍼",
+  "address": "인천 연수구 청량로 104",
+  "combination": "",
+  "lat": 37.41734,
+  "lng": 126.65594
+ },
+ {
+  "name": "로또복권",
+  "address": "인천 서해구 중봉대로612번길 10-17",
+  "combination": "",
+  "lat": 37.5339,
+  "lng": 126.65203
+ },
+ {
+  "name": "노다지로또",
+  "address": "인천 검단구 완정로 179 검단제이원빌딩 108호",
+  "combination": "",
+  "lat": 37.60228,
+  "lng": 126.65651
+ },
+ {
+  "name": "복권나라",
+  "address": "인천 서해구 거북로 80",
+  "combination": "",
+  "lat": 37.503082,
+  "lng": 126.67062
+ },
+ {
+  "name": "대박천하마트",
+  "address": "인천 부평구 굴포로 48",
+  "combination": "",
+  "lat": 37.511578,
+  "lng": 126.7263
+ },
+ {
+  "name": "대박천하마트",
+  "address": "인천 부평구 굴포로 48",
+  "combination": "",
+  "lat": 37.511578,
+  "lng": 126.7263
+ },
+ {
+  "name": "대박천하마트",
+  "address": "인천 부평구 굴포로 48",
+  "combination": "",
+  "lat": 37.511578,
+  "lng": 126.7263
+ },
+ {
+  "name": "인성미니슈퍼",
+  "address": "인천 부평구 세월천로 46 1호(청천동)",
+  "combination": "",
+  "lat": 37.51319,
+  "lng": 126.7042
+ },
+ {
+  "name": "대박천하마트",
+  "address": "인천 부평구 굴포로 48",
+  "combination": "",
+  "lat": 37.511578,
+  "lng": 126.7263
+ },
+ {
+  "name": "대박천하마트",
+  "address": "인천 부평구 굴포로 48",
+  "combination": "",
+  "lat": 37.511578,
+  "lng": 126.7263
+ },
+ {
+  "name": "운수대통",
+  "address": "인천 부평구 동암광장로 6 1층 A호",
+  "combination": "",
+  "lat": 37.47086,
+  "lng": 126.70218
+ },
+ {
+  "name": "대박천하마트",
+  "address": "인천 부평구 굴포로 48",
+  "combination": "",
+  "lat": 37.511578,
+  "lng": 126.7263
+ },
+ {
+  "name": "대박천하마트",
+  "address": "인천 부평구 굴포로 48",
+  "combination": "",
+  "lat": 37.511578,
+  "lng": 126.7263
+ },
+ {
+  "name": "가정슈퍼",
+  "address": "인천 미추홀구 숙골로43번길 158-19",
+  "combination": "",
+  "lat": 37.46712,
+  "lng": 126.65708
+ },
+ {
+  "name": "대동슈퍼",
+  "address": "인천 남동구 만수로 81",
+  "combination": "",
+  "lat": 37.46261,
+  "lng": 126.73622
+ },
+ {
+  "name": "골든티켓",
+  "address": "인천 남동구 만수서로 23 101호",
+  "combination": "",
+  "lat": 37.460896,
+  "lng": 126.72893
+ },
+ {
+  "name": "대박왕국",
+  "address": "인천 남동구 구월말로 18 1층",
+  "combination": "",
+  "lat": 37.450504,
+  "lng": 126.72461
+ },
+ {
+  "name": "에덴건강원",
+  "address": "인천 남동구 백범로 332-1 1층",
+  "combination": "",
+  "lat": 37.464584,
+  "lng": 126.71357
+ },
+ {
+  "name": "대동슈퍼",
+  "address": "인천 남동구 만수로 81",
+  "combination": "",
+  "lat": 37.46261,
+  "lng": 126.73622
+ },
+ {
+  "name": "모세 로또판매점",
+  "address": "인천 남동구 호구포로 210 103호",
+  "combination": "",
+  "lat": 37.40154,
+  "lng": 126.70975
+ },
+ {
+  "name": "아시아드 복권방",
+  "address": "인천 남동구 인하로 559 107호",
+  "combination": "",
+  "lat": 37.443066,
+  "lng": 126.70887
+ },
+ {
+  "name": "복드림복권판매점",
+  "address": "인천 남동구 문화로 113 1층",
+  "combination": "",
+  "lat": 37.44924,
+  "lng": 126.69931
+ },
+ {
+  "name": "대박왕국",
+  "address": "인천 남동구 구월말로 18 1층",
+  "combination": "",
+  "lat": 37.450504,
+  "lng": 126.72461
+ },
+ {
+  "name": "행복드림",
+  "address": "인천 계양구 장제로 879",
+  "combination": "",
+  "lat": 37.545475,
+  "lng": 126.73872
+ },
+ {
+  "name": "상록로또",
+  "address": "인천 계양구 장제로 718",
+  "combination": "",
+  "lat": 37.531837,
+  "lng": 126.73428
+ },
+ {
+  "name": "로또복권판매점및마트",
+  "address": "광주 북구 서방로 147",
+  "combination": "",
+  "lat": 35.176167,
+  "lng": 126.92968
+ },
+ {
+  "name": "풍향동복권나라",
+  "address": "전남광주 북구 필문대로 79",
+  "combination": "",
+  "lat": 35.16276,
+  "lng": 126.92807
+ },
+ {
+  "name": "알리바이오치점",
+  "address": "전남광주 북구 안산로 47-2 2동(오치동)",
+  "combination": "",
+  "lat": 35.191673,
+  "lng": 126.90177
+ },
+ {
+  "name": "행복로또",
+  "address": "전남광주 동구 남문로 699 행복로또",
+  "combination": "",
+  "lat": 35.13296,
+  "lng": 126.92802
+ },
+ {
+  "name": "동원슈퍼",
+  "address": "전남광주 남구 대남대로 277-1",
+  "combination": "",
+  "lat": 35.137066,
+  "lng": 126.89665
+ },
+ {
+  "name": "돼지복권방",
+  "address": "전남광주 남구 군분로 77 1층",
+  "combination": "",
+  "lat": 35.14,
+  "lng": 126.89169
+ },
+ {
+  "name": "차밍플라워 로또",
+  "address": "전남광주 광산구 풍영로 41 동구빌딩1층",
+  "combination": "",
+  "lat": 35.175625,
+  "lng": 126.81157
+ },
+ {
+  "name": "차밍플라워 로또",
+  "address": "전남광주 광산구 풍영로 41 동구빌딩1층",
+  "combination": "",
+  "lat": 35.175625,
+  "lng": 126.81157
+ },
+ {
+  "name": "행복드림로또",
+  "address": "전남광주 광산구 왕버들로 265 1층 103-1호",
+  "combination": "",
+  "lat": 35.196247,
+  "lng": 126.83767
+ },
+ {
+  "name": "차밍플라워 로또",
+  "address": "전남광주 광산구 풍영로 41 동구빌딩1층",
+  "combination": "",
+  "lat": 35.175625,
+  "lng": 126.81157
+ },
+ {
+  "name": "차밍플라워 로또",
+  "address": "전남광주 광산구 풍영로 41 동구빌딩1층",
+  "combination": "",
+  "lat": 35.175625,
+  "lng": 126.81157
+ },
+ {
+  "name": "차밍플라워 로또",
+  "address": "전남광주 광산구 풍영로 41 동구빌딩1층",
+  "combination": "",
+  "lat": 35.175625,
+  "lng": 126.81157
+ },
+ {
+  "name": "행복드림로또",
+  "address": "전남광주 광산구 왕버들로 265 1층 103-1호",
+  "combination": "",
+  "lat": 35.196247,
+  "lng": 126.83767
+ },
+ {
+  "name": "열매로또복권",
+  "address": "대전 유성구 은구비서로 31-1 102호, 지족동",
+  "combination": "",
+  "lat": 36.37504,
+  "lng": 127.32048
+ },
+ {
+  "name": "원내복권방",
+  "address": "대전 유성구 원내로 35",
+  "combination": "",
+  "lat": 36.300148,
+  "lng": 127.31961
+ },
+ {
+  "name": "원내복권방",
+  "address": "대전 유성구 원내로 35",
+  "combination": "",
+  "lat": 36.300148,
+  "lng": 127.31961
+ },
+ {
+  "name": "그린미니마트",
+  "address": "대전 서구 도산로181번길 2 편의점",
+  "combination": "",
+  "lat": 36.324688,
+  "lng": 127.37851
+ },
+ {
+  "name": "로또방(복권판매점)",
+  "address": "대전 서구 갈마로 193",
+  "combination": "",
+  "lat": 36.337505,
+  "lng": 127.37744
+ },
+ {
+  "name": "돈벼락맞는곳",
+  "address": "대전 서구 복수남로 16",
+  "combination": "",
+  "lat": 36.297783,
+  "lng": 127.37957
+ },
+ {
+  "name": "돈벼락맞는곳",
+  "address": "대전 서구 복수남로 16",
+  "combination": "",
+  "lat": 36.297783,
+  "lng": 127.37957
+ },
+ {
+  "name": "로또복권벽산블루밍",
+  "address": "대전 서구 갈마로 262",
+  "combination": "",
+  "lat": 36.332844,
+  "lng": 127.38235
+ },
+ {
+  "name": "로또복권벽산블루밍",
+  "address": "대전 서구 갈마로 262",
+  "combination": "",
+  "lat": 36.332844,
+  "lng": 127.38235
+ },
+ {
+  "name": "스카이25",
+  "address": "대전 서구 둔산중로 40 리치빌빌딩117호",
+  "combination": "",
+  "lat": 36.35031,
+  "lng": 127.38725
+ },
+ {
+  "name": "돈벼락맞는곳",
+  "address": "대전 서구 복수남로 16",
+  "combination": "",
+  "lat": 36.297783,
+  "lng": 127.37957
+ },
+ {
+  "name": "제우스테크",
+  "address": "대전 서구 원도안로 30",
+  "combination": "",
+  "lat": 36.306778,
+  "lng": 127.34865
+ },
+ {
+  "name": "행운플러스",
+  "address": "대전 대덕구 덕암로 214",
+  "combination": "",
+  "lat": 36.439465,
+  "lng": 127.42388
+ },
+ {
+  "name": "일등복권방",
+  "address": "울산 중구 북부순환도로 879",
+  "combination": "",
+  "lat": 35.58092,
+  "lng": 129.34615
+ },
+ {
+  "name": "보람 복권방",
+  "address": "울산 울주군 동부8길 21",
+  "combination": "",
+  "lat": 35.5648,
+  "lng": 129.12624
+ },
+ {
+  "name": "로또명당진하점",
+  "address": "울산 울주군 해맞이로 1578",
+  "combination": "",
+  "lat": 35.382557,
+  "lng": 129.34232
+ },
+ {
+  "name": "행운열차복권방",
+  "address": "울산 울주군 반구대로 833-1",
+  "combination": "",
+  "lat": 35.564644,
+  "lng": 129.1274
+ },
+ {
+  "name": "덕하복권명당",
+  "address": "울산 울주군 덕하로 238",
+  "combination": "",
+  "lat": 35.49195,
+  "lng": 129.30518
+ },
+ {
+  "name": "에스에프마트",
+  "address": "울산 북구 동대17길 2",
+  "combination": "",
+  "lat": 35.63029,
+  "lng": 129.35158
+ },
+ {
+  "name": "에스에프마트",
+  "address": "울산 북구 동대17길 2",
+  "combination": "",
+  "lat": 35.63029,
+  "lng": 129.35158
+ },
+ {
+  "name": "에스에프마트",
+  "address": "울산 북구 동대17길 2",
+  "combination": "",
+  "lat": 35.63029,
+  "lng": 129.35158
+ },
+ {
+  "name": "에스에프마트",
+  "address": "울산 북구 동대17길 2",
+  "combination": "",
+  "lat": 35.63029,
+  "lng": 129.35158
+ },
+ {
+  "name": "에스에프마트",
+  "address": "울산 북구 동대17길 2",
+  "combination": "",
+  "lat": 35.63029,
+  "lng": 129.35158
+ },
+ {
+  "name": "에스에프마트",
+  "address": "울산 북구 동대17길 2",
+  "combination": "",
+  "lat": 35.63029,
+  "lng": 129.35158
+ },
+ {
+  "name": "영화유통(1등복권방)",
+  "address": "울산 남구 신정로 19 삼성아파트 상가 204-101",
+  "combination": "",
+  "lat": 35.53427,
+  "lng": 129.32176
+ },
+ {
+  "name": "영화유통(1등복권방)",
+  "address": "울산 남구 신정로 19 삼성아파트 상가 204-101",
+  "combination": "",
+  "lat": 35.53427,
+  "lng": 129.32176
+ },
+ {
+  "name": "영화유통(1등복권방)",
+  "address": "울산 남구 신정로 19 삼성아파트 상가 204-101",
+  "combination": "",
+  "lat": 35.53427,
+  "lng": 129.32176
+ },
+ {
+  "name": "당첨",
+  "address": "울산 남구 월평로 42-1",
+  "combination": "",
+  "lat": 35.541546,
+  "lng": 129.31042
+ },
+ {
+  "name": "영화유통(1등복권방)",
+  "address": "울산 남구 신정로 19 삼성아파트 상가 204-101",
+  "combination": "",
+  "lat": 35.53427,
+  "lng": 129.32176
+ },
+ {
+  "name": "이마트24울산삼산본동점",
+  "address": "울산 남구 돋질로 445",
+  "combination": "",
+  "lat": 35.542732,
+  "lng": 129.35352
+ },
+ {
+  "name": "동명로또",
+  "address": "경기 화성시 동탄구 동탄기흥로257번나길 8-1 103호",
+  "combination": "",
+  "lat": 37.182602,
+  "lng": 127.08964
+ },
+ {
+  "name": "동명로또",
+  "address": "경기 화성시 동탄구 동탄기흥로257번나길 8-1 103호",
+  "combination": "",
+  "lat": 37.182602,
+  "lng": 127.08964
+ },
+ {
+  "name": "신영통",
+  "address": "경기 화성시 병점구 영통로27번길 8",
+  "combination": "",
+  "lat": 37.233402,
+  "lng": 127.06333
+ },
+ {
+  "name": "한방복권방",
+  "address": "경기 화성시 병점구 용주로 25",
+  "combination": "",
+  "lat": 37.205193,
+  "lng": 127.01398
+ },
+ {
+  "name": "동명로또",
+  "address": "경기 화성시 동탄구 동탄기흥로257번나길 8-1 103호",
+  "combination": "",
+  "lat": 37.182602,
+  "lng": 127.08964
+ },
+ {
+  "name": "동명로또",
+  "address": "경기 화성시 동탄구 동탄기흥로257번나길 8-1 103호",
+  "combination": "",
+  "lat": 37.182602,
+  "lng": 127.08964
+ },
+ {
+  "name": "황금복권방",
+  "address": "경기 화성시 병점구 병점2로 16",
+  "combination": "",
+  "lat": 37.205505,
+  "lng": 127.03869
+ },
+ {
+  "name": "동명로또",
+  "address": "경기 화성시 동탄구 동탄기흥로257번나길 8-1 103호",
+  "combination": "",
+  "lat": 37.182602,
+  "lng": 127.08964
+ },
+ {
+  "name": "씨유 동탄다원점",
+  "address": "경기 화성시 동탄구 동탄영천로 81-5 106호",
+  "combination": "",
+  "lat": 37.20968,
+  "lng": 127.10297
+ },
+ {
+  "name": "행운나눔점 (로또복권)",
+  "address": "경기 화성시 효행구 와우로 74-1 101호",
+  "combination": "",
+  "lat": 37.213593,
+  "lng": 126.97404
+ },
+ {
+  "name": "행복드림로또판매점",
+  "address": "경기 평택시 권관길 123-2 1층",
+  "combination": "",
+  "lat": 36.92048,
+  "lng": 126.91165
+ },
+ {
+  "name": "L마트",
+  "address": "경기 평택시 안청로 340 케이디프라자 제1층 114호",
+  "combination": "",
+  "lat": 37.018314,
+  "lng": 126.91566
+ },
+ {
+  "name": "통통복권",
+  "address": "경기 평택시 고덕여염8길 43 1층 101호",
+  "combination": "",
+  "lat": 37.04006,
+  "lng": 127.04809
+ },
+ {
+  "name": "이충복권방",
+  "address": "경기 평택시 송탄로 108 1층103호",
+  "combination": "",
+  "lat": 37.054478,
+  "lng": 127.056
+ },
+ {
+  "name": "노다지복권방서정지점",
+  "address": "경기 평택시 서정역로 23",
+  "combination": "",
+  "lat": 37.05622,
+  "lng": 127.05547
+ },
+ {
+  "name": "럭키데이복권방",
+  "address": "경기 평택시 고덕국제3길 148 1층 103호",
+  "combination": "",
+  "lat": 37.050343,
+  "lng": 127.04726
+ },
+ {
+  "name": "마린슈퍼로또",
+  "address": "경기 평택시 동서촌로 104-1 1층",
+  "combination": "",
+  "lat": 36.964153,
+  "lng": 127.06374
+ },
+ {
+  "name": "월드크리닝센트럴자이점점",
+  "address": "경기 평택시 상서재로 50 416동108호 근생-1동",
+  "combination": "",
+  "lat": 37.019257,
+  "lng": 127.10115
+ },
+ {
+  "name": "행복드림로또판매점",
+  "address": "경기 평택시 권관길 123-2 1층",
+  "combination": "",
+  "lat": 36.92048,
+  "lng": 126.91165
+ },
+ {
+  "name": "이충복권방",
+  "address": "경기 평택시 송탄로 108 1층103호",
+  "combination": "",
+  "lat": 37.054478,
+  "lng": 127.056
+ },
+ {
+  "name": "희망복권",
+  "address": "경기 평택시 만세로 1776 성경마트 동일건물",
+  "combination": "",
+  "lat": 37.009537,
+  "lng": 127.10745
+ },
+ {
+  "name": "씨스페이스 신대점",
+  "address": "경기 평택시 평남로 58 1층 CU편의점 내",
+  "combination": "",
+  "lat": 37.002747,
+  "lng": 127.05895
+ },
+ {
+  "name": "행복드림로또판매점",
+  "address": "경기 평택시 권관길 123-2 1층",
+  "combination": "",
+  "lat": 36.92048,
+  "lng": 126.91165
+ },
+ {
+  "name": "이충복권방",
+  "address": "경기 평택시 송탄로 108 1층103호",
+  "combination": "",
+  "lat": 37.054478,
+  "lng": 127.056
+ },
+ {
+  "name": "노다지복권방서정지점",
+  "address": "경기 평택시 서정역로 23",
+  "combination": "",
+  "lat": 37.05622,
+  "lng": 127.05547
+ },
+ {
+  "name": "로또외에방법없다",
+  "address": "경기 파주시 동산2길 55 1층 101호",
+  "combination": "",
+  "lat": 37.758415,
+  "lng": 126.77204
+ },
+ {
+  "name": "태양복권방",
+  "address": "경기 파주시 사임당로 138-1",
+  "combination": "",
+  "lat": 37.866184,
+  "lng": 126.80655
+ },
+ {
+  "name": "대박행진 복권랜드",
+  "address": "경기 파주시 금빛로 22 금촌프라자107호",
+  "combination": "",
+  "lat": 37.75165,
+  "lng": 126.76692
+ },
+ {
+  "name": "꿈을이루는집",
+  "address": "경기 파주시 천정구로 85",
+  "combination": "",
+  "lat": 37.74308,
+  "lng": 126.7513
+ },
+ {
+  "name": "로또복권방",
+  "address": "경기 파주시 중앙로 263",
+  "combination": "",
+  "lat": 37.759598,
+  "lng": 126.777374
+ },
+ {
+  "name": "로또복권방",
+  "address": "경기 파주시 중앙로 263",
+  "combination": "",
+  "lat": 37.759598,
+  "lng": 126.777374
+ },
+ {
+  "name": "복권닷컴",
+  "address": "경기 의정부시 시민로 155",
+  "combination": "",
+  "lat": 37.73758,
+  "lng": 127.05231
+ },
+ {
+  "name": "금수 복권판매점",
+  "address": "경기 의정부시 둔야로 70",
+  "combination": "",
+  "lat": 37.742054,
+  "lng": 127.03959
+ },
+ {
+  "name": "금수 복권판매점",
+  "address": "경기 의정부시 둔야로 70",
+  "combination": "",
+  "lat": 37.742054,
+  "lng": 127.03959
+ },
+ {
+  "name": "행운복권",
+  "address": "경기 의정부시 평화로 359 상가동 110호",
+  "combination": "",
+  "lat": 37.724003,
+  "lng": 127.04794
+ },
+ {
+  "name": "금수 복권판매점",
+  "address": "경기 의정부시 둔야로 70",
+  "combination": "",
+  "lat": 37.742054,
+  "lng": 127.03959
+ },
+ {
+  "name": "명진슈퍼",
+  "address": "경기 의왕시 효행로 15",
+  "combination": "",
+  "lat": 37.34923,
+  "lng": 126.974396
+ },
+ {
+  "name": "정우",
+  "address": "경기 용인시 처인구 백옥대로 574 C동상가",
+  "combination": "",
+  "lat": 37.187943,
+  "lng": 127.20613
+ },
+ {
+  "name": "용인수여공원점",
+  "address": "경기 용인시 처인구 금령로 27 17(김장량동) GS25",
+  "combination": "",
+  "lat": 37.235012,
+  "lng": 127.19931
+ },
+ {
+  "name": "용인수여공원점",
+  "address": "경기 용인시 처인구 금령로 27 17(김장량동) GS25",
+  "combination": "",
+  "lat": 37.235012,
+  "lng": 127.19931
+ },
+ {
+  "name": "주택복권방",
+  "address": "경기 용인시 수지구 풍덕천로 144-1 103호",
+  "combination": "",
+  "lat": 37.323883,
+  "lng": 127.09748
+ },
+ {
+  "name": "복주머니 복권판매점",
+  "address": "경기 용인시 기흥구 동백5로 21-5",
+  "combination": "",
+  "lat": 37.27687,
+  "lng": 127.15206
+ },
+ {
+  "name": "복주머니 복권판매점",
+  "address": "경기 용인시 기흥구 동백5로 21-5",
+  "combination": "",
+  "lat": 37.27687,
+  "lng": 127.15206
+ },
+ {
+  "name": "신로또",
+  "address": "경기 용인시 기흥구 덕영대로 1920",
+  "combination": "",
+  "lat": 37.256523,
+  "lng": 127.09605
+ },
+ {
+  "name": "가수로또복권",
+  "address": "경기 오산시 발안로 1354",
+  "combination": "",
+  "lat": 37.14115,
+  "lng": 127.04717
+ },
+ {
+  "name": "가수로또복권",
+  "address": "경기 오산시 발안로 1354",
+  "combination": "",
+  "lat": 37.14115,
+  "lng": 127.04717
+ },
+ {
+  "name": "행운복권방",
+  "address": "경기 양평군 용문로 358-1 1층",
+  "combination": "",
+  "lat": 37.48435,
+  "lng": 127.59367
+ },
+ {
+  "name": "행운복권방",
+  "address": "경기 양평군 용문로 358-1 1층",
+  "combination": "",
+  "lat": 37.48435,
+  "lng": 127.59367
+ },
+ {
+  "name": "천하명당복권방",
+  "address": "경기 안양시 만안구 덕천로 108",
+  "combination": "",
+  "lat": 37.39073,
+  "lng": 126.93405
+ },
+ {
+  "name": "가두판매점",
+  "address": "경기 안양시 만안구 안양로 330-1",
+  "combination": "",
+  "lat": 37.40129,
+  "lng": 126.91958
+ },
+ {
+  "name": "세경로또방",
+  "address": "경기 안양시 동안구 달안로 112 1층 복권방",
+  "combination": "",
+  "lat": 37.39631,
+  "lng": 126.95475
+ },
+ {
+  "name": "메이",
+  "address": "경기 안양시 동안구 경수대로 715",
+  "combination": "",
+  "lat": 37.38549,
+  "lng": 126.95078
+ },
+ {
+  "name": "세경로또방",
+  "address": "경기 안양시 동안구 달안로 112 1층 복권방",
+  "combination": "",
+  "lat": 37.39631,
+  "lng": 126.95475
+ },
+ {
+  "name": "1등 복권방",
+  "address": "경기 안성시 대소길 3 1층 2호",
+  "combination": "",
+  "lat": 37.041733,
+  "lng": 127.13495
+ },
+ {
+  "name": "안성휴게소 복권판매점(부산방향)",
+  "address": "경기 안성시 경부고속도로 365 안성휴게소 하행선 내",
+  "combination": "",
+  "lat": 37.01358,
+  "lng": 127.14471
+ },
+ {
+  "name": "행운복권방",
+  "address": "경기 안성시 서동대로 7184 103호",
+  "combination": "",
+  "lat": 37.083485,
+  "lng": 127.44803
+ },
+ {
+  "name": "일등드림복권판매점",
+  "address": "경기 안산시 상록구 성호로 102 102호",
+  "combination": "",
+  "lat": 37.313732,
+  "lng": 126.86254
+ },
+ {
+  "name": "일등드림복권판매점",
+  "address": "경기 안산시 상록구 성호로 102 102호",
+  "combination": "",
+  "lat": 37.313732,
+  "lng": 126.86254
+ },
+ {
+  "name": "복권슈퍼",
+  "address": "경기 안산시 단원구 지곡로 111",
+  "combination": "",
+  "lat": 37.339523,
+  "lng": 126.79552
+ },
+ {
+  "name": "자유복권편의점",
+  "address": "경기 안산시 단원구 화랑로 358",
+  "combination": "",
+  "lat": 37.321,
+  "lng": 126.82749
+ },
+ {
+  "name": "다니엘사",
+  "address": "경기 안산시 단원구 원선1로 38 101호",
+  "combination": "",
+  "lat": 37.32648,
+  "lng": 126.80352
+ },
+ {
+  "name": "물왕호수복권 전자담배",
+  "address": "경기 시흥시 목감남서로 9-29 109호",
+  "combination": "",
+  "lat": 37.378147,
+  "lng": 126.85253
+ },
+ {
+  "name": "종합복권슈퍼",
+  "address": "경기 시흥시 마유로 336 정일빌딩104",
+  "combination": "",
+  "lat": 37.345745,
+  "lng": 126.73558
+ },
+ {
+  "name": "천하명당복권방",
+  "address": "경기 수원시 팔달구 매산로 2",
+  "combination": "",
+  "lat": 37.266647,
+  "lng": 127.00188
+ },
+ {
+  "name": "코끼리 복권방",
+  "address": "경기 수원시 팔달구 매산로 17 1층 우측",
+  "combination": "",
+  "lat": 37.267616,
+  "lng": 127.00333
+ },
+ {
+  "name": "매향슈퍼",
+  "address": "경기 수원시 팔달구 창룡대로 42-1",
+  "combination": "",
+  "lat": 37.28264,
+  "lng": 127.02102
+ },
+ {
+  "name": "영화모음",
+  "address": "경기 수원시 장안구 금당로39번길 6 뉴타운프라자A-107",
+  "combination": "",
+  "lat": 37.303192,
+  "lng": 127.0161
+ },
+ {
+  "name": "영화모음",
+  "address": "경기 수원시 장안구 금당로39번길 6 뉴타운프라자A-107",
+  "combination": "",
+  "lat": 37.303192,
+  "lng": 127.0161
+ },
+ {
+  "name": "공원슈퍼",
+  "address": "경기 수원시 장안구 팔달로 255 1층(영화동)",
+  "combination": "",
+  "lat": 37.288826,
+  "lng": 127.01293
+ },
+ {
+  "name": "설레임 복권",
+  "address": "경기 수원시 영통구 삼성로168번길 21 1층",
+  "combination": "",
+  "lat": 37.25838,
+  "lng": 127.05779
+ },
+ {
+  "name": "대박명당",
+  "address": "경기 수원시 권선구 호매실로104번길 90 1층 104호(호매실동, 제이디타워)",
+  "combination": "",
+  "lat": 37.259586,
+  "lng": 126.96269
+ },
+ {
+  "name": "로또복권편의점",
+  "address": "경기 수원시 권선구 세류로 51 1층",
+  "combination": "",
+  "lat": 37.26388,
+  "lng": 127.00765
+ },
+ {
+  "name": "복명당복권방",
+  "address": "경기 수원시 권선구 탑동로 64-1 수유빌딩 1층(탑동)",
+  "combination": "",
+  "lat": 37.274628,
+  "lng": 126.97393
+ },
+ {
+  "name": "왕대박로또",
+  "address": "경기 성남시 중원구 둔촌대로 133 (성남동)",
+  "combination": "",
+  "lat": 37.429207,
+  "lng": 127.13365
+ },
+ {
+  "name": "럭키로또판매점",
+  "address": "경기 성남시 수정구 수정로 68 1층 3호",
+  "combination": "",
+  "lat": 37.43964,
+  "lng": 127.12829
+ },
+ {
+  "name": "럭키로또판매점",
+  "address": "경기 성남시 수정구 수정로 68 1층 3호",
+  "combination": "",
+  "lat": 37.43964,
+  "lng": 127.12829
+ },
+ {
+  "name": "럭키로또판매점",
+  "address": "경기 성남시 수정구 수정로 68 1층 3호",
+  "combination": "",
+  "lat": 37.43964,
+  "lng": 127.12829
+ },
+ {
+  "name": "럭키로또판매점",
+  "address": "경기 성남시 수정구 수정로 68 1층 3호",
+  "combination": "",
+  "lat": 37.43964,
+  "lng": 127.12829
+ },
+ {
+  "name": "럭키로또판매점",
+  "address": "경기 성남시 수정구 수정로 68 1층 3호",
+  "combination": "",
+  "lat": 37.43964,
+  "lng": 127.12829
+ },
+ {
+  "name": "로또복권방",
+  "address": "경기 성남시 분당구 대왕판교로 660 1층 136호",
+  "combination": "",
+  "lat": 37.400684,
+  "lng": 127.106964
+ },
+ {
+  "name": "태인(금돼지) 복권",
+  "address": "경기 성남시 분당구 돌마로 85 제105호(금곡동, 동양프라자)",
+  "combination": "",
+  "lat": 37.35035,
+  "lng": 127.11133
+ },
+ {
+  "name": "태인(금돼지) 복권",
+  "address": "경기 성남시 분당구 돌마로 85 제105호(금곡동, 동양프라자)",
+  "combination": "",
+  "lat": 37.35035,
+  "lng": 127.11133
+ },
+ {
+  "name": "나눔이매로또",
+  "address": "경기 성남시 분당구 양현로94번길 21 구두28호점",
+  "combination": "",
+  "lat": 37.390984,
+  "lng": 127.12636
+ },
+ {
+  "name": "현대사",
+  "address": "경기 성남시 분당구 미금일로 77 102호",
+  "combination": "",
+  "lat": 37.3456,
+  "lng": 127.111084
+ },
+ {
+  "name": "럭키",
+  "address": "경기 부천시 평천로 729",
+  "combination": "",
+  "lat": 37.51529,
+  "lng": 126.77188
+ },
+ {
+  "name": "럭키",
+  "address": "경기 부천시 평천로 729",
+  "combination": "",
+  "lat": 37.51529,
+  "lng": 126.77188
+ },
+ {
+  "name": "럭키",
+  "address": "경기 부천시 평천로 729",
+  "combination": "",
+  "lat": 37.51529,
+  "lng": 126.77188
+ },
+ {
+  "name": "복권천하",
+  "address": "경기 부천시 원미구 길주로 280 1층 116호",
+  "combination": "",
+  "lat": 37.502907,
+  "lng": 126.77319
+ },
+ {
+  "name": "Q복권방",
+  "address": "경기 부천시 옥산로 152",
+  "combination": "",
+  "lat": 37.507236,
+  "lng": 126.78045
+ },
+ {
+  "name": "럭키",
+  "address": "경기 부천시 평천로 729",
+  "combination": "",
+  "lat": 37.51529,
+  "lng": 126.77188
+ },
+ {
+  "name": "송내매표소",
+  "address": "경기 부천시 송내대로 37 104호",
+  "combination": "",
+  "lat": 37.48689,
+  "lng": 126.75285
+ },
+ {
+  "name": "여월마트",
+  "address": "경기 부천시 소사로 660",
+  "combination": "",
+  "lat": 37.51523,
+  "lng": 126.80317
+ },
+ {
+  "name": "송내매표소",
+  "address": "경기 부천시 송내대로 37 104호",
+  "combination": "",
+  "lat": 37.48689,
+  "lng": 126.75285
+ },
+ {
+  "name": "예스마트중동점",
+  "address": "경기 부천시 부흥로200번길 32",
+  "combination": "",
+  "lat": 37.49478,
+  "lng": 126.76429
+ },
+ {
+  "name": "럭키",
+  "address": "경기 부천시 평천로 729",
+  "combination": "",
+  "lat": 37.51529,
+  "lng": 126.77188
+ },
+ {
+  "name": "럭키",
+  "address": "경기 부천시 평천로 729",
+  "combination": "",
+  "lat": 37.51529,
+  "lng": 126.77188
+ },
+ {
+  "name": "럭키",
+  "address": "경기 부천시 평천로 729",
+  "combination": "",
+  "lat": 37.51529,
+  "lng": 126.77188
+ },
+ {
+  "name": "송내매표소",
+  "address": "경기 부천시 송내대로 37 104호",
+  "combination": "",
+  "lat": 37.48689,
+  "lng": 126.75285
+ },
+ {
+  "name": "럭키",
+  "address": "경기 부천시 평천로 729",
+  "combination": "",
+  "lat": 37.51529,
+  "lng": 126.77188
+ },
+ {
+  "name": "럭키",
+  "address": "경기 부천시 평천로 729",
+  "combination": "",
+  "lat": 37.51529,
+  "lng": 126.77188
+ },
+ {
+  "name": "럭키",
+  "address": "경기 부천시 평천로 729",
+  "combination": "",
+  "lat": 37.51529,
+  "lng": 126.77188
+ },
+ {
+  "name": "대명로또편의점",
+  "address": "경기 동두천시 중앙로227번길 3 1층",
+  "combination": "",
+  "lat": 37.901833,
+  "lng": 127.05283
+ },
+ {
+  "name": "오남 로또택배",
+  "address": "경기 남양주시 진건오남로 814 B동 1층 5호",
+  "combination": "",
+  "lat": 37.699303,
+  "lng": 127.20233
+ },
+ {
+  "name": "패밀리복권방",
+  "address": "경기 남양주시 늘을1로16번길 29 늘봄타워 107호",
+  "combination": "",
+  "lat": 37.654083,
+  "lng": 127.24333
+ },
+ {
+  "name": "아이스파티 희망로또",
+  "address": "경기 남양주시 청학로114번길 9 나동",
+  "combination": "",
+  "lat": 37.70907,
+  "lng": 127.11441
+ },
+ {
+  "name": "동행복권(로또복권)",
+  "address": "경기 남양주시 퇴계원로 103-1 1층",
+  "combination": "",
+  "lat": 37.655544,
+  "lng": 127.1442
+ },
+ {
+  "name": "피엘 컴퍼니",
+  "address": "경기 남양주시 해밀예당1로 28 하나로마트 계산대 옆",
+  "combination": "",
+  "lat": 37.711246,
+  "lng": 127.18617
+ },
+ {
+  "name": "동행복권(로또복권)",
+  "address": "경기 남양주시 퇴계원로 103-1 1층",
+  "combination": "",
+  "lat": 37.655544,
+  "lng": 127.1442
+ },
+ {
+  "name": "오남 로또택배",
+  "address": "경기 남양주시 진건오남로 814 B동 1층 5호",
+  "combination": "",
+  "lat": 37.699303,
+  "lng": 127.20233
+ },
+ {
+  "name": "금도깨비복권전문점",
+  "address": "경기 김포시 월하로 721",
+  "combination": "",
+  "lat": 37.709805,
+  "lng": 126.63473
+ },
+ {
+  "name": "금도깨비복권전문점",
+  "address": "경기 김포시 월하로 721",
+  "combination": "",
+  "lat": 37.709805,
+  "lng": 126.63473
+ },
+ {
+  "name": "금도깨비복권전문점",
+  "address": "경기 김포시 월하로 721",
+  "combination": "",
+  "lat": 37.709805,
+  "lng": 126.63473
+ },
+ {
+  "name": "금도깨비복권전문점",
+  "address": "경기 김포시 월하로 721",
+  "combination": "",
+  "lat": 37.709805,
+  "lng": 126.63473
+ },
+ {
+  "name": "금도깨비복권전문점",
+  "address": "경기 김포시 월하로 721",
+  "combination": "",
+  "lat": 37.709805,
+  "lng": 126.63473
+ },
+ {
+  "name": "운수좋은날",
+  "address": "경기 구리시 장자대로86번길 46 1층 111호",
+  "combination": "",
+  "lat": 37.586754,
+  "lng": 127.13881
+ },
+ {
+  "name": "문형리 슈퍼복권",
+  "address": "경기 광주시 오포로 423",
+  "combination": "",
+  "lat": 37.340828,
+  "lng": 127.20392
+ },
+ {
+  "name": "쌍동복권방",
+  "address": "경기 광주시 경충대로 1109 목향가구 건물 1층",
+  "combination": "",
+  "lat": 37.375862,
+  "lng": 127.29593
+ },
+ {
+  "name": "초월대박복권방",
+  "address": "경기 광주시 경충대로 1252",
+  "combination": "",
+  "lat": 37.386703,
+  "lng": 127.28823
+ },
+ {
+  "name": "복권판매점 중대물빛공원점",
+  "address": "경기 광주시 순암로 289 시진상가 맞은편 1층",
+  "combination": "",
+  "lat": 37.40191,
+  "lng": 127.22022
+ },
+ {
+  "name": "세븐일레븐 광주중대로또점",
+  "address": "경기 광주시 순암로 409",
+  "combination": "",
+  "lat": 37.40693,
+  "lng": 127.20846
+ },
+ {
+  "name": "복권판매점",
+  "address": "경기 광명시 광명로 908 (광명동)",
+  "combination": "",
+  "lat": 37.47988,
+  "lng": 126.85494
+ },
+ {
+  "name": "광민 노다지 복권방",
+  "address": "경기 광명시 하안로287번길 9 제1층 7호(하안동, 대하빌딩)",
+  "combination": "",
+  "lat": 37.460873,
+  "lng": 126.87975
+ },
+ {
+  "name": "복권판매점",
+  "address": "경기 광명시 광명로 908 (광명동)",
+  "combination": "",
+  "lat": 37.47988,
+  "lng": 126.85494
+ },
+ {
+  "name": "복권판매점",
+  "address": "경기 광명시 광명로 908 (광명동)",
+  "combination": "",
+  "lat": 37.47988,
+  "lng": 126.85494
+ },
+ {
+  "name": "복권판매점",
+  "address": "경기 광명시 광명로 908 (광명동)",
+  "combination": "",
+  "lat": 37.47988,
+  "lng": 126.85494
+ },
+ {
+  "name": "바이올(철산점)",
+  "address": "경기 광명시 디지털로33번길 23",
+  "combination": "",
+  "lat": 37.4759,
+  "lng": 126.87011
+ },
+ {
+  "name": "복권판매점",
+  "address": "경기 광명시 광명로 908 (광명동)",
+  "combination": "",
+  "lat": 37.47988,
+  "lng": 126.85494
+ },
+ {
+  "name": "복권판매점",
+  "address": "경기 광명시 광명로 908 (광명동)",
+  "combination": "",
+  "lat": 37.47988,
+  "lng": 126.85494
+ },
+ {
+  "name": "복권판매점",
+  "address": "경기 고양시 일산서구 일산로 502 분산상가동 1층 4호(일산동, 후곡마을14단지)",
+  "combination": "",
+  "lat": 37.67617,
+  "lng": 126.77195
+ },
+ {
+  "name": "행복드림로또",
+  "address": "경기 고양시 일산서구 일산로 662 101호",
+  "combination": "",
+  "lat": 37.683006,
+  "lng": 126.7558
+ },
+ {
+  "name": "매점",
+  "address": "경기 고양시 일산서구 일청로65번길 3 1층",
+  "combination": "",
+  "lat": 37.689407,
+  "lng": 126.77366
+ },
+ {
+  "name": "복권판매점",
+  "address": "경기 고양시 일산서구 일산로 502 분산상가동 1층 4호(일산동, 후곡마을14단지)",
+  "combination": "",
+  "lat": 37.67617,
+  "lng": 126.77195
+ },
+ {
+  "name": "로데오복권방",
+  "address": "경기 고양시 일산동구 무궁화로 40 우림보보카운티108",
+  "combination": "",
+  "lat": 37.662888,
+  "lng": 126.7688
+ },
+ {
+  "name": "마두역상행선 가판대",
+  "address": "경기 고양시 일산동구 중앙로 1181 마두역 중앙 횡단보도 오른쪽",
+  "combination": "",
+  "lat": 37.65225,
+  "lng": 126.77708
+ },
+ {
+  "name": "인스토어편의점",
+  "address": "경기 고양시 덕양구 화정로 53 새롬프라자1층 112호",
+  "combination": "",
+  "lat": 37.635223,
+  "lng": 126.83188
+ },
+ {
+  "name": "대박",
+  "address": "경기 고양시 덕양구 원당로 87 1층",
+  "combination": "",
+  "lat": 37.660126,
+  "lng": 126.8363
+ },
+ {
+  "name": "꽃보다 아이스크림",
+  "address": "경기 고양시 덕양구 도래울로 16 상가동 1층 109호",
+  "combination": "",
+  "lat": 37.627586,
+  "lng": 126.86745
+ },
+ {
+  "name": "버스표판매소",
+  "address": "경기 고양시 덕양구 중앙로557번길 7-23 비금빌딩앞",
+  "combination": "",
+  "lat": 37.622818,
+  "lng": 126.83626
+ },
+ {
+  "name": "우두로또",
+  "address": "강원 춘천시 영서로 2784 예전 로또판매점 바로옆 건물 1층",
+  "combination": "",
+  "lat": 37.901867,
+  "lng": 127.72869
+ },
+ {
+  "name": "전우사",
+  "address": "강원 춘천시 금강로 44 1층",
+  "combination": "",
+  "lat": 37.880608,
+  "lng": 127.72709
+ },
+ {
+  "name": "복권맛집",
+  "address": "강원 춘천시 춘천로449번길 20-4 103호",
+  "combination": "",
+  "lat": 37.89408,
+  "lng": 127.75404
+ },
+ {
+  "name": "우두로또",
+  "address": "강원 춘천시 영서로 2784 예전 로또판매점 바로옆 건물 1층",
+  "combination": "",
+  "lat": 37.901867,
+  "lng": 127.72869
+ },
+ {
+  "name": "금강",
+  "address": "강원 양양군 동해대로 3557",
+  "combination": "",
+  "lat": 38.154514,
+  "lng": 128.60768
+ },
+ {
+  "name": "일등복권방",
+  "address": "강원 강릉시 강릉대로 155 1층",
+  "combination": "",
+  "lat": 37.757347,
+  "lng": 128.88747
+ },
+ {
+  "name": "프로토용강점",
+  "address": "강원 강릉시 토성로 122 1층",
+  "combination": "",
+  "lat": 37.753952,
+  "lng": 128.89021
+ },
+ {
+  "name": "영광로또",
+  "address": "충북 충주시 중원대로 3822 1층",
+  "combination": "",
+  "lat": 36.96231,
+  "lng": 127.88233
+ },
+ {
+  "name": "복권나라",
+  "address": "충북 충주시 국원대로 128 1층",
+  "combination": "",
+  "lat": 36.98299,
+  "lng": 127.92854
+ },
+ {
+  "name": "복드림로또판매점",
+  "address": "충북 충주시 첨단산업9로 13 1충",
+  "combination": "",
+  "lat": 36.998962,
+  "lng": 127.84055
+ },
+ {
+  "name": "나온",
+  "address": "충북 충주시 금곡로 55 라동 (연수동)",
+  "combination": "",
+  "lat": 36.990524,
+  "lng": 127.937454
+ },
+ {
+  "name": "신율편의마트",
+  "address": "충북 청주시 흥덕구 신율로 147",
+  "combination": "",
+  "lat": 36.630684,
+  "lng": 127.44704
+ },
+ {
+  "name": "SUN마트예대점",
+  "address": "충북 청주시 흥덕구 송화로150번길 15-2 엠스퀘어102호",
+  "combination": "",
+  "lat": 36.664787,
+  "lng": 127.45104
+ },
+ {
+  "name": "썬마트",
+  "address": "충북 청주시 흥덕구 진재로23번길 25",
+  "combination": "",
+  "lat": 36.632587,
+  "lng": 127.42812
+ },
+ {
+  "name": "대박찬스",
+  "address": "충북 청주시 흥덕구 가경로161번길 3",
+  "combination": "",
+  "lat": 36.628986,
+  "lng": 127.43647
+ },
+ {
+  "name": "복터져",
+  "address": "충북 청주시 청원구 율량로 36 103호",
+  "combination": "",
+  "lat": 36.673286,
+  "lng": 127.49005
+ },
+ {
+  "name": "로또복권방분평점",
+  "address": "충북 청주시 서원구 월평로 78",
+  "combination": "",
+  "lat": 36.611187,
+  "lng": 127.49354
+ },
+ {
+  "name": "현도 삼거리",
+  "address": "충북 청주시 서원구 청남로 355",
+  "combination": "",
+  "lat": 36.48662,
+  "lng": 127.4236
+ },
+ {
+  "name": "엘에이다저스 복권방",
+  "address": "충북 청주시 흥덕구 진재로19번길 7",
+  "combination": "",
+  "lat": 36.6326,
+  "lng": 127.42909
+ },
+ {
+  "name": "로또명당금왕점",
+  "address": "충북 음성군 탑골길 55 세븐일레븐 금왕점",
+  "combination": "",
+  "lat": 36.990974,
+  "lng": 127.58637
+ },
+ {
+  "name": "서울로또방",
+  "address": "충북 옥천군 삼금로 8",
+  "combination": "",
+  "lat": 36.299557,
+  "lng": 127.56668
+ },
+ {
+  "name": "복권 Lotto",
+  "address": "충북 괴산군 괴강로 244 1층",
+  "combination": "",
+  "lat": 36.806297,
+  "lng": 127.81714
+ },
+ {
+  "name": "위앤조이",
+  "address": "충남 천안시 서북구 천안대로 1391",
+  "combination": "",
+  "lat": 36.864895,
+  "lng": 127.14962
+ },
+ {
+  "name": "봉서산로또토토",
+  "address": "충남 천안시 서북구 봉명로 25 1층 4호",
+  "combination": "",
+  "lat": 36.807594,
+  "lng": 127.131355
+ },
+ {
+  "name": "꿈대로 천안성성점",
+  "address": "충남 천안시 서북구 성성2길 47 1층",
+  "combination": "",
+  "lat": 36.843624,
+  "lng": 127.13121
+ },
+ {
+  "name": "정민책대여점",
+  "address": "충남 천안시 서북구 서부16길 56",
+  "combination": "",
+  "lat": 36.82202,
+  "lng": 127.14269
+ },
+ {
+  "name": "충청복권전문점",
+  "address": "충남 천안시 서북구 성환2로 108",
+  "combination": "",
+  "lat": 36.916958,
+  "lng": 127.13285
+ },
+ {
+  "name": "콘테인복권판매점",
+  "address": "충남 천안시 동남구 청수11로 13-11 건물 뒤편 콘테인커피숍 내",
+  "combination": "",
+  "lat": 36.783344,
+  "lng": 127.15368
+ },
+ {
+  "name": "운수대통복권방",
+  "address": "충남 천안시 동남구 대흥로 122 중앙시장 입구",
+  "combination": "",
+  "lat": 36.800488,
+  "lng": 127.14928
+ },
+ {
+  "name": "행운로또",
+  "address": "충남 아산시 충무로 1396",
+  "combination": "",
+  "lat": 36.897526,
+  "lng": 127.03526
+ },
+ {
+  "name": "로또명당인주점",
+  "address": "충남 아산시 서해로 519-2",
+  "combination": "",
+  "lat": 36.877625,
+  "lng": 126.89693
+ },
+ {
+  "name": "세븐일레븐아산용화성지점",
+  "address": "충남 아산시 시민로 292 1층 세븐일레븐 편의점내",
+  "combination": "",
+  "lat": 36.775703,
+  "lng": 126.99633
+ },
+ {
+  "name": "153로또판매점",
+  "address": "충남 아산시 배방로 57-23 1층",
+  "combination": "",
+  "lat": 36.77229,
+  "lng": 127.05734
+ },
+ {
+  "name": "복권명당",
+  "address": "충남 아산시 모산로91번길 9-2 1층",
+  "combination": "",
+  "lat": 36.77472,
+  "lng": 127.05231
+ },
+ {
+  "name": "최고의한방",
+  "address": "충남 아산시 음봉로681번길 24-2",
+  "combination": "",
+  "lat": 36.837025,
+  "lng": 127.08553
+ },
+ {
+  "name": "153로또판매점",
+  "address": "충남 아산시 배방로 57-23 1층",
+  "combination": "",
+  "lat": 36.77229,
+  "lng": 127.05734
+ },
+ {
+  "name": "드림로또",
+  "address": "충남 서산시 성연3로 123 상가동 107호(성연에드가오피스텔)",
+  "combination": "",
+  "lat": 36.829517,
+  "lng": 126.44781
+ },
+ {
+  "name": "까치로또",
+  "address": "충남 서산시 서해로 3362",
+  "combination": "",
+  "lat": 36.769325,
+  "lng": 126.45299
+ },
+ {
+  "name": "까치로또",
+  "address": "충남 서산시 서해로 3362",
+  "combination": "",
+  "lat": 36.769325,
+  "lng": 126.45299
+ },
+ {
+  "name": "송악로또복권판매점",
+  "address": "충남 당진시 서해로 6431",
+  "combination": "",
+  "lat": 36.89955,
+  "lng": 126.698586
+ },
+ {
+  "name": "지에스25서해휴게소",
+  "address": "충남 당진시 막부리길 218-1 서해휴게소 상가 1호",
+  "combination": "",
+  "lat": 36.978867,
+  "lng": 126.71053
+ },
+ {
+  "name": "제일복권",
+  "address": "충남 논산시 중앙로 235",
+  "combination": "",
+  "lat": 36.18859,
+  "lng": 127.10046
+ },
+ {
+  "name": "양지복권명당",
+  "address": "충남 논산시 해월로 211 1층",
+  "combination": "",
+  "lat": 36.206657,
+  "lng": 127.08973
+ },
+ {
+  "name": "복권명당",
+  "address": "충남 공주시 번영1로 41",
+  "combination": "",
+  "lat": 36.471855,
+  "lng": 127.13309
+ },
+ {
+  "name": "효자로또판매점",
+  "address": "전북 전주시 완산구 우전로 337 103호",
+  "combination": "",
+  "lat": 35.82467,
+  "lng": 127.101654
+ },
+ {
+  "name": "아주대박복권방",
+  "address": "전북 전주시 완산구 모악로 4767",
+  "combination": "",
+  "lat": 35.794815,
+  "lng": 127.13217
+ },
+ {
+  "name": "Letsgo복권유통",
+  "address": "전북 전주시 덕진구 무삼지로 29",
+  "combination": "",
+  "lat": 35.828194,
+  "lng": 127.16467
+ },
+ {
+  "name": "Letsgo복권유통",
+  "address": "전북 전주시 덕진구 무삼지로 29",
+  "combination": "",
+  "lat": 35.828194,
+  "lng": 127.16467
+ },
+ {
+  "name": "대박복권방",
+  "address": "전북 전주시 덕진구 건산로 252",
+  "combination": "",
+  "lat": 35.834675,
+  "lng": 127.16471
+ },
+ {
+  "name": "팡팡복권방",
+  "address": "전북 익산시 인북로 99",
+  "combination": "",
+  "lat": 35.93793,
+  "lng": 126.95262
+ },
+ {
+  "name": "또또복권방",
+  "address": "전북 익산시 고봉로32길 3",
+  "combination": "",
+  "lat": 35.95981,
+  "lng": 126.97169
+ },
+ {
+  "name": "로또명당",
+  "address": "전북 무주군 주계로8길 7",
+  "combination": "",
+  "lat": 36.00715,
+  "lng": 127.66167
+ },
+ {
+  "name": "대박찬스",
+  "address": "전북 군산시 칠성로 164",
+  "combination": "",
+  "lat": 35.969395,
+  "lng": 126.67932
+ },
+ {
+  "name": "로또찍고 토토찍고",
+  "address": "전북 군산시 조촌로 168 가동 1층 103호",
+  "combination": "",
+  "lat": 35.9792,
+  "lng": 126.7379
+ },
+ {
+  "name": "그린복권방",
+  "address": "전북 군산시 신설로 26",
+  "combination": "",
+  "lat": 35.97033,
+  "lng": 126.69507
+ },
+ {
+  "name": "대박복권",
+  "address": "전남광주 화순군 광덕로 127 고인돌공원 교차로 부근 1층 건물, 현대자동차 옆",
+  "combination": "",
+  "lat": 35.05604,
+  "lng": 126.9922
+ },
+ {
+  "name": "대박복권",
+  "address": "전남광주 화순군 광덕로 127 고인돌공원 교차로 부근 1층 건물, 현대자동차 옆",
+  "combination": "",
+  "lat": 35.05604,
+  "lng": 126.9922
+ },
+ {
+  "name": "대박복권",
+  "address": "전남광주 화순군 광덕로 127 고인돌공원 교차로 부근 1층 건물, 현대자동차 옆",
+  "combination": "",
+  "lat": 35.05604,
+  "lng": 126.9922
+ },
+ {
+  "name": "대박복권",
+  "address": "전남광주 화순군 광덕로 127 고인돌공원 교차로 부근 1층 건물, 현대자동차 옆",
+  "combination": "",
+  "lat": 35.05604,
+  "lng": 126.9922
+ },
+ {
+  "name": "대박복권",
+  "address": "전남광주 화순군 광덕로 127 고인돌공원 교차로 부근 1층 건물, 현대자동차 옆",
+  "combination": "",
+  "lat": 35.05604,
+  "lng": 126.9922
+ },
+ {
+  "name": "대박복권판매점",
+  "address": "전남광주 영암군 대불주거7로 21 1층",
+  "combination": "",
+  "lat": 34.755302,
+  "lng": 126.45359
+ },
+ {
+  "name": "천하명당",
+  "address": "전남광주 여수시 망마로 107",
+  "combination": "",
+  "lat": 34.757202,
+  "lng": 127.67402
+ },
+ {
+  "name": "천하명당",
+  "address": "전남광주 여수시 망마로 107",
+  "combination": "",
+  "lat": 34.757202,
+  "lng": 127.67402
+ },
+ {
+  "name": "일레븐마트무선점",
+  "address": "전남광주 여수시 성산로 19",
+  "combination": "",
+  "lat": 34.77389,
+  "lng": 127.63977
+ },
+ {
+  "name": "토마토 남악복권방",
+  "address": "전남광주 무안군 남악4로82번길 44 1층",
+  "combination": "",
+  "lat": 34.811886,
+  "lng": 126.47033
+ },
+ {
+  "name": "준혁복권방",
+  "address": "전남광주 목포시 백년대로 69-2 1층",
+  "combination": "",
+  "lat": 34.799217,
+  "lng": 126.39701
+ },
+ {
+  "name": "에이데이마트",
+  "address": "전남광주 목포시 백년대로375번길 42 에이데이마트",
+  "combination": "",
+  "lat": 34.810642,
+  "lng": 126.42535
+ },
+ {
+  "name": "복권판매점(담양)",
+  "address": "전남광주 담양군 중앙로 32-1",
+  "combination": "",
+  "lat": 35.31607,
+  "lng": 126.98345
+ },
+ {
+  "name": "알리바이(나주점)",
+  "address": "전남광주 나주시 나주로 142 알리바이",
+  "combination": "",
+  "lat": 35.03133,
+  "lng": 126.71715
+ },
+ {
+  "name": "로터리편의마트",
+  "address": "경북 포항시 북구 서동로 85 육거리",
+  "combination": "",
+  "lat": 36.040752,
+  "lng": 129.36723
+ },
+ {
+  "name": "더리터경북왜관점로또명당",
+  "address": "경북 칠곡군 중앙로 95 1층 커피\u0026로또명당",
+  "combination": "",
+  "lat": 35.983376,
+  "lng": 128.39839
+ },
+ {
+  "name": "SKY정보통신",
+  "address": "경북 청도군 청화로 140 1층",
+  "combination": "",
+  "lat": 35.64453,
+  "lng": 128.74144
+ },
+ {
+  "name": "창신로또",
+  "address": "경북 영천시 언하공단로 83",
+  "combination": "",
+  "lat": 35.98591,
+  "lng": 128.95454
+ },
+ {
+  "name": "대동도기상사",
+  "address": "경북 영천시 금완로 30 복권방",
+  "combination": "",
+  "lat": 35.96032,
+  "lng": 128.93188
+ },
+ {
+  "name": "로또복권",
+  "address": "경북 영천시 호국로 470",
+  "combination": "",
+  "lat": 35.98425,
+  "lng": 128.98714
+ },
+ {
+  "name": "로또복권",
+  "address": "경북 영천시 호국로 470",
+  "combination": "",
+  "lat": 35.98425,
+  "lng": 128.98714
+ },
+ {
+  "name": "이마트24뉴영주동산점",
+  "address": "경북 영주시 향교길 108-37",
+  "combination": "",
+  "lat": 36.83217,
+  "lng": 128.63333
+ },
+ {
+  "name": "이마트24뉴영주동산점",
+  "address": "경북 영주시 향교길 108-37",
+  "combination": "",
+  "lat": 36.83217,
+  "lng": 128.63333
+ },
+ {
+  "name": "이마트24뉴영주동산점",
+  "address": "경북 영주시 향교길 108-37",
+  "combination": "",
+  "lat": 36.83217,
+  "lng": 128.63333
+ },
+ {
+  "name": "이마트24뉴영주동산점",
+  "address": "경북 영주시 향교길 108-37",
+  "combination": "",
+  "lat": 36.83217,
+  "lng": 128.63333
+ },
+ {
+  "name": "진양상회",
+  "address": "경북 영주시 선비로 68",
+  "combination": "",
+  "lat": 36.81123,
+  "lng": 128.62408
+ },
+ {
+  "name": "이마트24뉴영주동산점",
+  "address": "경북 영주시 향교길 108-37",
+  "combination": "",
+  "lat": 36.83217,
+  "lng": 128.63333
+ },
+ {
+  "name": "진양상회",
+  "address": "경북 영주시 선비로 68",
+  "combination": "",
+  "lat": 36.81123,
+  "lng": 128.62408
+ },
+ {
+  "name": "행복마트",
+  "address": "경북 김천시 혁신로 185 메타폴리스상가 120호",
+  "combination": "",
+  "lat": 36.11752,
+  "lng": 128.18394
+ },
+ {
+  "name": "행복마트",
+  "address": "경북 김천시 혁신로 185 메타폴리스상가 120호",
+  "combination": "",
+  "lat": 36.11752,
+  "lng": 128.18394
+ },
+ {
+  "name": "역전로또",
+  "address": "경북 구미시 구미중앙로 72",
+  "combination": "",
+  "lat": 36.129063,
+  "lng": 128.3306
+ },
+ {
+  "name": "행운로또",
+  "address": "경북 구미시 들성로 106 1층102호",
+  "combination": "",
+  "lat": 36.1556,
+  "lng": 128.33376
+ },
+ {
+  "name": "행운로또",
+  "address": "경북 구미시 들성로 106 1층102호",
+  "combination": "",
+  "lat": 36.1556,
+  "lng": 128.33376
+ },
+ {
+  "name": "미니풀 복권판매점",
+  "address": "경북 구미시 상사서로 81",
+  "combination": "",
+  "lat": 36.08981,
+  "lng": 128.35497
+ },
+ {
+  "name": "행운로또",
+  "address": "경북 구미시 들성로 106 1층102호",
+  "combination": "",
+  "lat": 36.1556,
+  "lng": 128.33376
+ },
+ {
+  "name": "행운로또",
+  "address": "경북 구미시 들성로 106 1층102호",
+  "combination": "",
+  "lat": 36.1556,
+  "lng": 128.33376
+ },
+ {
+  "name": "행운로또",
+  "address": "경북 구미시 들성로 106 1층102호",
+  "combination": "",
+  "lat": 36.1556,
+  "lng": 128.33376
+ },
+ {
+  "name": "진량대원로또",
+  "address": "경북 경산시 공단5로4길 57 GS25시 진량대원점",
+  "combination": "",
+  "lat": 35.85847,
+  "lng": 128.82095
+ },
+ {
+  "name": "나눔로또",
+  "address": "경남 함안군 용산1길 33 1층",
+  "combination": "",
+  "lat": 35.30892,
+  "lng": 128.51694
+ },
+ {
+  "name": "행운마트",
+  "address": "경남 함안군 오곡로 92",
+  "combination": "",
+  "lat": 35.277008,
+  "lng": 128.52148
+ },
+ {
+  "name": "월드복권방",
+  "address": "경남 통영시 북신시장1길 12 월드마트 내",
+  "combination": "",
+  "lat": 34.85658,
+  "lng": 128.42769
+ },
+ {
+  "name": "월드복권방",
+  "address": "경남 통영시 북신시장1길 12 월드마트 내",
+  "combination": "",
+  "lat": 34.85658,
+  "lng": 128.42769
+ },
+ {
+  "name": "행운드림",
+  "address": "경남 통영시 남해안대로 1869 학섬휴게소 內",
+  "combination": "",
+  "lat": 34.91787,
+  "lng": 128.35808
+ },
+ {
+  "name": "행운드림",
+  "address": "경남 통영시 남해안대로 1869 학섬휴게소 內",
+  "combination": "",
+  "lat": 34.91787,
+  "lng": 128.35808
+ },
+ {
+  "name": "아리랑마트",
+  "address": "경남 창원시 진해구 충장로 438",
+  "combination": "",
+  "lat": 35.149605,
+  "lng": 128.6977
+ },
+ {
+  "name": "세븐일레븐창원사림중앙점",
+  "address": "경남 창원시 의창구 창이대로413번길 32 세븐일레븐",
+  "combination": "",
+  "lat": 35.24447,
+  "lng": 128.68398
+ },
+ {
+  "name": "씨유 창원역점",
+  "address": "경남 창원시 의창구 의창대로 66 CU편의점",
+  "combination": "",
+  "lat": 35.25694,
+  "lng": 128.60767
+ },
+ {
+  "name": "행복상회",
+  "address": "경남 창원시 의창구 태복산로 317 오션5빌딩 106호",
+  "combination": "",
+  "lat": 35.250378,
+  "lng": 128.66753
+ },
+ {
+  "name": "폭스일레븐(창원점)",
+  "address": "경남 창원시 성산구 가양로136번길 14 대양빌딩102호",
+  "combination": "",
+  "lat": 35.20836,
+  "lng": 128.70808
+ },
+ {
+  "name": "창성로또",
+  "address": "경남 창원시 성산구 원이대로863번길 19 2단지상가 108호",
+  "combination": "",
+  "lat": 35.20872,
+  "lng": 128.69766
+ },
+ {
+  "name": "Goodday복권전문점",
+  "address": "경남 창원시 성산구 반송로50번길 14",
+  "combination": "",
+  "lat": 35.239998,
+  "lng": 128.66162
+ },
+ {
+  "name": "광덕마산",
+  "address": "경남 창원시 마산회원구 석전남8길 9 1층",
+  "combination": "",
+  "lat": 35.22868,
+  "lng": 128.57318
+ },
+ {
+  "name": "대박복권",
+  "address": "경남 창원시 마산회원구 옥정1길 21 1층",
+  "combination": "",
+  "lat": 35.249348,
+  "lng": 128.5225
+ },
+ {
+  "name": "산호 복권방",
+  "address": "경남 창원시 마산합포구 합포로 126-1 1층",
+  "combination": "",
+  "lat": 35.20932,
+  "lng": 128.58305
+ },
+ {
+  "name": "로또명당",
+  "address": "경남 창원시 마산합포구 문화동13길 17",
+  "combination": "",
+  "lat": 35.181408,
+  "lng": 128.5597
+ },
+ {
+  "name": "로또 복권방",
+  "address": "경남 창녕군 남지중앙로 42",
+  "combination": "",
+  "lat": 35.390564,
+  "lng": 128.47429
+ },
+ {
+  "name": "로또 복권방",
+  "address": "경남 창녕군 남지중앙로 42",
+  "combination": "",
+  "lat": 35.390564,
+  "lng": 128.47429
+ },
+ {
+  "name": "동행로또",
+  "address": "경남 진주시 소문길 27 1층",
+  "combination": "",
+  "lat": 35.17061,
+  "lng": 128.16475
+ },
+ {
+  "name": "동행로또",
+  "address": "경남 진주시 소문길 27 1층",
+  "combination": "",
+  "lat": 35.17061,
+  "lng": 128.16475
+ },
+ {
+  "name": "동행로또",
+  "address": "경남 진주시 소문길 27 1층",
+  "combination": "",
+  "lat": 35.17061,
+  "lng": 128.16475
+ },
+ {
+  "name": "동행로또",
+  "address": "경남 진주시 소문길 27 1층",
+  "combination": "",
+  "lat": 35.17061,
+  "lng": 128.16475
+ },
+ {
+  "name": "동행로또",
+  "address": "경남 진주시 소문길 27 1층",
+  "combination": "",
+  "lat": 35.17061,
+  "lng": 128.16475
+ },
+ {
+  "name": "행복 복권판매점",
+  "address": "경남 양산시 신기로 64 1층",
+  "combination": "",
+  "lat": 35.35629,
+  "lng": 129.04436
+ },
+ {
+  "name": "행복 복권판매점",
+  "address": "경남 양산시 신기로 64 1층",
+  "combination": "",
+  "lat": 35.35629,
+  "lng": 129.04436
+ },
+ {
+  "name": "지에스(GS25)뉴양산혜인점",
+  "address": "경남 양산시 웅상대로 955 GS편의점",
+  "combination": "",
+  "lat": 35.384575,
+  "lng": 129.15503
+ },
+ {
+  "name": "행복 복권판매점",
+  "address": "경남 양산시 신기로 64 1층",
+  "combination": "",
+  "lat": 35.35629,
+  "lng": 129.04436
+ },
+ {
+  "name": "행복 복권판매점",
+  "address": "경남 양산시 신기로 64 1층",
+  "combination": "",
+  "lat": 35.35629,
+  "lng": 129.04436
+ },
+ {
+  "name": "행복 복권판매점",
+  "address": "경남 양산시 신기로 64 1층",
+  "combination": "",
+  "lat": 35.35629,
+  "lng": 129.04436
+ },
+ {
+  "name": "삼호판매점",
+  "address": "경남 양산시 서창로 176 복권판매점",
+  "combination": "",
+  "lat": 35.415127,
+  "lng": 129.1716
+ },
+ {
+  "name": "행복 복권판매점",
+  "address": "경남 양산시 신기로 64 1층",
+  "combination": "",
+  "lat": 35.35629,
+  "lng": 129.04436
+ },
+ {
+  "name": "홈런 복권판매점",
+  "address": "경남 사천시 벌리2길 42",
+  "combination": "",
+  "lat": 34.939617,
+  "lng": 128.08269
+ },
+ {
+  "name": "홈런 복권판매점",
+  "address": "경남 사천시 벌리2길 42",
+  "combination": "",
+  "lat": 34.939617,
+  "lng": 128.08269
+ },
+ {
+  "name": "홈런 복권판매점",
+  "address": "경남 사천시 벌리2길 42",
+  "combination": "",
+  "lat": 34.939617,
+  "lng": 128.08269
+ },
+ {
+  "name": "홈런 복권판매점",
+  "address": "경남 사천시 벌리2길 42",
+  "combination": "",
+  "lat": 34.939617,
+  "lng": 128.08269
+ },
+ {
+  "name": "홈런 복권판매점",
+  "address": "경남 사천시 벌리2길 42",
+  "combination": "",
+  "lat": 34.939617,
+  "lng": 128.08269
+ },
+ {
+  "name": "진빈레코드",
+  "address": "경남 밀양시 북성로 7",
+  "combination": "",
+  "lat": 35.498558,
+  "lng": 128.74329
+ },
+ {
+  "name": "AM\u0026PM",
+  "address": "경남 김해시 가락로 43 복권판매점",
+  "combination": "",
+  "lat": 35.23037,
+  "lng": 128.8819
+ },
+ {
+  "name": "삼영복권",
+  "address": "경남 김해시 전하로 275 복권판매점",
+  "combination": "",
+  "lat": 35.22813,
+  "lng": 128.87195
+ },
+ {
+  "name": "신명",
+  "address": "경남 거제시 장평2로 19 덕산아내1차 상가동 102호",
+  "combination": "",
+  "lat": 34.88695,
+  "lng": 128.60925
+ },
+ {
+  "name": "제주대림점",
+  "address": "제주 제주시 과원북2길 48",
+  "combination": "",
+  "lat": 33.47872,
+  "lng": 126.4876
+ },
+ {
+  "name": "황금복권",
+  "address": "제주 제주시 서광로 171",
+  "combination": "",
+  "lat": 33.50021,
+  "lng": 126.51472
+ },
+ {
+  "name": "세븐",
+  "address": "제주 제주시 동광로 142",
+  "combination": "",
+  "lat": 33.508175,
+  "lng": 126.54166
+ },
+ {
+  "name": "제주대림점",
+  "address": "제주 제주시 과원북2길 48",
+  "combination": "",
+  "lat": 33.47872,
+  "lng": 126.4876
+ },
+ {
+  "name": "동홍코사마트",
+  "address": "제주 서귀포시 동홍서로 108",
+  "combination": "",
+  "lat": 33.258667,
+  "lng": 126.56966
+ }
+]
